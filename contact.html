@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – AstroTech 2027</title>
+  <meta name="description" content="Contact the AstroTech 2027 organizing committee by email or with the contact form.">
+  <meta name="theme-color" content="#100D27">
+  <link rel="icon" href="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style-additions-pages.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="home.js"></script>
+</head>
+<body id="top" class="page page--contact">
+
+  <!-- Animated space background (styles live in style.css) -->
+  <div class="space-bg" aria-hidden="true">
+    <div class="constellation constellation-one">
+      <svg viewBox="0 0 400 260" focusable="false">
+        <polyline class="constellation-lines" points="30,200 110,140 190,170 260,90 340,60"/>
+        <polyline class="constellation-lines" points="190,170 230,230 300,200"/>
+        <g class="constellation-stars">
+          <circle cx="30" cy="200" r="3"/>
+          <circle cx="110" cy="140" r="4"/>
+          <circle cx="190" cy="170" r="3"/>
+          <circle cx="260" cy="90" r="4"/>
+          <circle cx="340" cy="60" r="3"/>
+          <circle cx="230" cy="230" r="3"/>
+          <circle cx="300" cy="200" r="4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+
+      <a class="brand" href="index.html" aria-label="AstroTech 2027 – Back to home">
+        <!-- Decorative logo: the brand name is already provided as text next to it -->
+        <img class="brand__logo" src="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" alt="" width="40" height="40">
+        <span class="brand__text">
+          <span class="brand__name">AstroTech</span>
+          <span class="brand__edition">Conference 2027</span>
+        </span>
+      </a>
+
+      <!-- main.js toggles aria-expanded on this button and the "is-open" class on #main-nav -->
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-nav-state="closed">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="topics.html">Topics</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="speakers.html">Speakers</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="program.html">Program</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="venue.html">Venue</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Gallery</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="faq.html">FAQ</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="contact.html" aria-current="page">Contact</a></li>
+          <li class="main-nav__item main-nav__item--cta">
+            <a class="btn btn--primary btn--small" href="registration.html">Registration</a>
+          </li>
+          <li class="main-nav__item main-nav__item--organizer">
+            <a class="btn btn--outline btn--small" href="login.html">Organizer Space</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ============================== PAGE INTRO ============================== -->
+    <section class="page-hero" id="overview" aria-labelledby="page-title">
+      <div class="container">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb__item" aria-current="page">Contact</li>
+          </ol>
+        </nav>
+
+        <p class="page-hero__theme">International Conference on Space Systems and Experimental Astrophysics</p>
+        <h1 class="page-hero__title" id="page-title">Contact the organizers</h1>
+        <p class="page-hero__lead">
+          Questions about registration, abstracts, workshops, travel, or partnerships? Write to the organizing committee and we will reply as soon as we can.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT DETAILS + FORM ============================== -->
+    <section class="content-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="contact-title">Contact details and form</h2>
+
+        <div class="contact-layout">
+
+          <!-- Contact details -->
+          <aside class="contact-details" id="contact-details" aria-labelledby="details-title">
+            <h3 class="subsection-title" id="details-title">Organizing committee</h3>
+
+            <!-- PHP: contacts can come from a `contact` table (id, department, email, phone) -->
+            <ul class="contact-list" data-source="contacts">
+              <li class="contact-card" data-contact-id="1">
+                <h4 class="contact-card__title">General information</h4>
+                <p class="contact-card__line"><a href="mailto:info@astrotech2027.example">info@astrotech2027.example</a></p>
+              </li>
+              <li class="contact-card" data-contact-id="2">
+                <h4 class="contact-card__title">Registration and invitation letters</h4>
+                <p class="contact-card__line"><a href="mailto:registration@astrotech2027.example">registration@astrotech2027.example</a></p>
+              </li>
+              <li class="contact-card" data-contact-id="3">
+                <h4 class="contact-card__title">Scientific program and abstracts</h4>
+                <p class="contact-card__line"><a href="mailto:program@astrotech2027.example">program@astrotech2027.example</a></p>
+              </li>
+              <li class="contact-card" data-contact-id="4">
+                <h4 class="contact-card__title">Partners and industry</h4>
+                <p class="contact-card__line"><a href="mailto:partners@astrotech2027.example">partners@astrotech2027.example</a></p>
+              </li>
+            </ul>
+
+            <div class="detail-card">
+              <h4 class="contact-card__title">Venue</h4>
+              <address>
+                University Conference Center<br>
+                Constantine, Algeria<br>
+                <a href="venue.html">Directions and accommodation</a>
+              </address>
+              <p class="contact-card__line">Phone: [to be added]</p>
+              <p class="contact-card__line">Replies usually within [number] working days.</p>
+            </div>
+          </aside>
+
+          <!-- Contact form -->
+          <div class="contact-form-wrap">
+            <h3 class="subsection-title" id="form-title">Send a message</h3>
+            <p class="subsection-intro">Fields marked with an asterisk (*) are required.</p>
+
+            <!--
+              Backend: handle this POST request in contact-submit.php (validate and sanitize on the server too,
+              send the email or save it in the database, then return JSON or redirect with a status message).
+              main.js can send it with AJAX and show the result inside #form-status.
+            -->
+            <form class="contact-form" id="contact-form" action="contact-submit.php" method="post"
+                  aria-labelledby="form-title" novalidate>
+
+              <div class="form-row">
+                <div class="field">
+                  <label class="field__label" for="contact-name">Full name *</label>
+                  <input class="field__control" id="contact-name" name="name" type="text"
+                         required minlength="2" maxlength="100" autocomplete="name"
+                         aria-describedby="contact-name-error">
+                  <p class="field__error" id="contact-name-error" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label class="field__label" for="contact-email">Email address *</label>
+                  <input class="field__control" id="contact-email" name="email" type="email"
+                         required maxlength="150" autocomplete="email" inputmode="email"
+                         aria-describedby="contact-email-error">
+                  <p class="field__error" id="contact-email-error" hidden></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label class="field__label" for="contact-affiliation">Institution or company</label>
+                  <input class="field__control" id="contact-affiliation" name="affiliation" type="text"
+                         maxlength="150" autocomplete="organization">
+                </div>
+
+                <div class="field">
+                  <label class="field__label" for="contact-subject">Subject *</label>
+                  <select class="field__control" id="contact-subject" name="subject" required
+                          aria-describedby="contact-subject-error">
+                    <option value="" selected disabled>Choose a subject</option>
+                    <option value="registration">Registration</option>
+                    <option value="abstracts">Abstracts and presentations</option>
+                    <option value="workshops">Workshops</option>
+                    <option value="travel">Travel and accommodation</option>
+                    <option value="partnership">Partnership or sponsorship</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <p class="field__error" id="contact-subject-error" hidden></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="contact-message">Message *</label>
+                <textarea class="field__control" id="contact-message" name="message" rows="6"
+                          required minlength="10" maxlength="2000"
+                          aria-describedby="contact-message-hint contact-message-error"></textarea>
+                <p class="field__hint" id="contact-message-hint">Between 10 and 2000 characters.</p>
+                <p class="field__error" id="contact-message-error" hidden></p>
+              </div>
+
+              <!-- Spam trap: hidden from people, ignored by assistive technology. The server must reject submissions where it is filled in. -->
+              <div class="form-trap" aria-hidden="true">
+                <label for="contact-website">Leave this field empty</label>
+                <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="field field--check">
+                <input id="contact-consent" name="consent" type="checkbox" value="yes" required
+                       aria-describedby="contact-consent-error">
+                <label for="contact-consent">
+                  I agree that my details will be used to answer my message, as described in the
+                  <a href="privacy-policy.html">privacy policy</a>. *
+                </label>
+                <p class="field__error" id="contact-consent-error" hidden></p>
+              </div>
+
+              <!-- Add a hidden CSRF token field here when the PHP backend is ready, e.g. name="csrf_token" -->
+
+              <div class="form-actions">
+                <button class="btn btn--primary btn--large" type="submit">Send message</button>
+                <button class="btn btn--outline btn--large" type="reset">Clear form</button>
+              </div>
+
+              <!-- JS/PHP: success or error message after submission -->
+              <p class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CALL TO ACTION ============================== -->
+    <section class="cta-banner" id="join" aria-labelledby="join-title">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__content">
+          <h2 class="cta-banner__title" id="join-title">Ready to join AstroTech 2027?</h2>
+          <p class="cta-banner__text">Check the FAQ for quick answers, or register now.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a class="btn btn--primary btn--large" href="registration.html">Register for the conference</a>
+          <a class="btn btn--secondary btn--large" href="faq.html">Read the FAQ</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container site-footer__grid">
+
+      <section class="site-footer__about" aria-labelledby="footer-about-title">
+        <h2 class="site-footer__title" id="footer-about-title">AstroTech 2027</h2>
+        <p>A conference on satellites, launch vehicles, space instrumentation, and experimental astrophysics.</p>
+      </section>
+
+      <nav class="site-footer__nav" aria-labelledby="footer-nav-title">
+        <h2 class="site-footer__title" id="footer-nav-title">Quick links</h2>
+        <ul class="site-footer__list">
+          <li><a href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li><a href="topics.html">Topics</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="site-footer__venue" aria-labelledby="footer-venue-title">
+        <h2 class="site-footer__title" id="footer-venue-title">Venue</h2>
+        <!-- PHP: address from the `conference` table -->
+        <address class="site-footer__address">
+          University Conference Center<br>
+          Constantine, Algeria<br>
+          <a href="venue.html">Directions and accommodation</a>
+        </address>
+        <p><time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time></p>
+      </section>
+
+      <nav class="site-footer__social" aria-labelledby="footer-social-title">
+        <h2 class="site-footer__title" id="footer-social-title">Follow us</h2>
+        <!-- Replace the hrefs with the conference's official accounts -->
+        <ul class="social-list">
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__legal container">
+      <p>&copy; <span id="footer-year">2027</span> AstroTech – University project. All rights reserved.</p>
+      <ul class="site-footer__legal-links">
+        <li><a href="legal-notice.html">Legal notice</a></li>
+        <li><a href="terms-of-use.html">Terms of use</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+      </ul>
+      <a class="site-footer__back-to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

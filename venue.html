@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Venue – AstroTech 2027</title>
+  <meta name="description" content="Venue information for AstroTech 2027: University Conference Center in Constantine, Algeria, with arrival notes, practical information, and accommodation guidance.">
+  <meta name="theme-color" content="#100D27">
+  <link rel="icon" href="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css" href="style-additions-pages.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="home.js" defer></script>
+  <script src="venue.js" defer></script>
+</head>
+<body id="top" class="page page--venue">
+
+  <!-- Animated space background (styles live in style.css) -->
+  <div class="space-bg" aria-hidden="true">
+    <div class="constellation constellation-one">
+      <svg viewBox="0 0 400 260" focusable="false">
+        <polyline class="constellation-lines" points="30,200 110,140 190,170 260,90 340,60"/>
+        <polyline class="constellation-lines" points="190,170 230,230 300,200"/>
+        <g class="constellation-stars">
+          <circle cx="30" cy="200" r="3"/>
+          <circle cx="110" cy="140" r="4"/>
+          <circle cx="190" cy="170" r="3"/>
+          <circle cx="260" cy="90" r="4"/>
+          <circle cx="340" cy="60" r="3"/>
+          <circle cx="230" cy="230" r="3"/>
+          <circle cx="300" cy="200" r="4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+
+      <a class="brand" href="index.html" aria-label="AstroTech 2027 – Back to home">
+        <!-- Decorative logo: the brand name is already provided as text next to it -->
+        <img class="brand__logo" src="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" alt="" width="40" height="40">
+        <span class="brand__text">
+          <span class="brand__name">AstroTech</span>
+          <span class="brand__edition">Conference 2027</span>
+        </span>
+      </a>
+
+      <!-- main.js toggles aria-expanded on this button and the "is-open" class on #main-nav -->
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-nav-state="closed">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="topics.html">Topics</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="speakers.html">Speakers</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="program.html">Program</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="venue.html" aria-current="page">Venue</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Gallery</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="faq.html">FAQ</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact</a></li>
+          <li class="main-nav__item main-nav__item--cta">
+            <a class="btn btn--primary btn--small" href="registration.html">Registration</a>
+          </li>
+          <li class="main-nav__item main-nav__item--organizer">
+            <a class="btn btn--outline btn--small" href="login.html">Organizer Space</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ============================== PAGE INTRO ============================== -->
+    <section class="page-hero" id="overview" aria-labelledby="page-title">
+      <div class="container">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb__item" aria-current="page">Venue</li>
+          </ol>
+        </nav>
+
+        <p class="page-hero__theme">International Conference on Space Systems and Experimental Astrophysics</p>
+        <h1 class="page-hero__title" id="page-title">Venue and travel</h1>
+        <p class="page-hero__lead">
+          AstroTech 2027 takes place at the University Conference Center in Constantine, Algeria. This page gathers what you need to plan your trip, from arrival to accommodation.
+        </p>
+
+        <!-- PHP: values can come from the `conference` table (start_date, end_date, venue) -->
+        <ul class="page-hero__facts" aria-label="Key conference information">
+          <li class="page-hero__fact">
+            <span class="page-hero__fact-label">Dates</span>
+            <time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time>
+          </li>
+          <li class="page-hero__fact">
+            <span class="page-hero__fact-label">Venue</span>
+            University Conference Center, Constantine, Algeria
+          </li>
+        </ul>
+
+        <!-- In-page navigation: smooth scrolling is handled by main.js -->
+        <nav class="toc" aria-label="On this page">
+          <ul class="toc__list">
+            <li><a class="toc__link" href="#center">Conference center</a></li>
+            <li><a class="toc__link" href="#arrival">Getting there</a></li>
+            <li><a class="toc__link" href="#practical">Practical information</a></li>
+            <li><a class="toc__link" href="#accommodation">Accommodation</a></li>
+          </ul>
+        </nav>
+
+      </div>
+    </section>
+
+    <!-- ============================== CONFERENCE CENTER ============================== -->
+    <section class="content-section" id="center" aria-labelledby="center-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="center-title">The conference center</h2>
+          <p class="section-intro">
+            Sessions, workshops, and hardware demonstrations all take place on one site,
+            so you can move easily between rooms.
+          </p>
+        </header>
+
+        <div class="split">
+          <!-- PHP: details can come from the `conference` and `room` tables -->
+          <div class="split__main">
+            <h3 class="subsection-title">Spaces used by the conference</h3>
+            <ul class="info-grid" id="venue-spaces">
+              <li class="info-card">
+                <h4 class="info-card__title">Main auditorium</h4>
+                <p class="info-card__text">Opening and closing sessions, invited talks, and plenary discussions.</p>
+              </li>
+              <li class="info-card">
+                <h4 class="info-card__title">Parallel session rooms</h4>
+                <p class="info-card__text">Track sessions on satellites, propulsion, instrumentation, and experimental physics.</p>
+              </li>
+              <li class="info-card">
+                <h4 class="info-card__title">Workshop and laboratory area</h4>
+                <p class="info-card__text">Hands-on workshops and hardware demonstrations for students and teams.</p>
+              </li>
+              <li class="info-card">
+                <h4 class="info-card__title">Poster and exhibition hall</h4>
+                <p class="info-card__text">Poster presentations, partner stands, and informal meetings during breaks.</p>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="split__side" aria-labelledby="address-title">
+            <h3 class="subsection-title" id="address-title">Address</h3>
+            <!-- PHP: address from the `conference` table -->
+            <address class="detail-card">
+              <strong>University Conference Center</strong><br>
+              [Street address]<br>
+              Constantine, Algeria<br>
+              <a href="contact.html">Contact the organizers</a>
+            </address>
+
+            <!-- Replace this placeholder with an embedded map or a static map image -->
+            <div class="map-placeholder" id="venue-map" role="img" aria-label="Map showing the University Conference Center in Constantine">
+              <p>Map to be added</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== GETTING THERE ============================== -->
+    <section class="content-section content-section--alt" id="arrival" aria-labelledby="arrival-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="arrival-title">Getting there</h2>
+          <p class="section-intro">
+            Constantine is a major city in eastern Algeria with an international airport and good rail and road connections.
+            Always confirm schedules and routes shortly before you travel.
+          </p>
+        </header>
+
+        <ul class="info-grid" id="transport-list">
+          <li class="info-card">
+            <h3 class="info-card__title">By air</h3>
+            <p class="info-card__text">
+              Mohamed Boudiaf International Airport serves Constantine. Check with your airline for
+              direct and connecting flights, and plan your arrival for the day before the opening session.
+            </p>
+          </li>
+          <li class="info-card">
+            <h3 class="info-card__title">By train</h3>
+            <p class="info-card__text">
+              The city has a central railway station with national connections. Trains are a practical
+              option if you are traveling from other Algerian cities.
+            </p>
+          </li>
+          <li class="info-card">
+            <h3 class="info-card__title">By road</h3>
+            <p class="info-card__text">
+              Taxis and ride services are available from the airport and station. Agree on the fare
+              or use the meter, and have the venue address ready in writing.
+            </p>
+          </li>
+          <li class="info-card">
+            <h3 class="info-card__title">Local transport</h3>
+            <p class="info-card__text">
+              Tram and bus lines connect parts of the city. Allow extra time in the morning, especially on opening day.
+            </p>
+          </li>
+        </ul>
+
+        <p class="note"><strong>Airport transfer:</strong> shuttle times and meeting points will be published here once confirmed.</p>
+      </div>
+    </section>
+
+    <!-- ============================== PRACTICAL INFORMATION ============================== -->
+    <section class="content-section" id="practical" aria-labelledby="practical-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="practical-title">Practical information</h2>
+        </header>
+
+        <dl class="detail-list" id="practical-list">
+          <div class="detail-list__row">
+            <dt>Entry requirements</dt>
+            <dd>International participants should check visa rules for their nationality early. The organizers can provide an invitation letter on request after registration.</dd>
+          </div>
+          <div class="detail-list__row">
+            <dt>Language</dt>
+            <dd>The conference language is English. Arabic and French are widely spoken in the city.</dd>
+          </div>
+          <div class="detail-list__row">
+            <dt>Currency</dt>
+            <dd>The local currency is the Algerian dinar. Plan how you will pay and exchange money before and after you arrive.</dd>
+          </div>
+          <div class="detail-list__row">
+            <dt>Weather in July</dt>
+            <dd>Days are usually hot and dry. Bring light clothing, sun protection, and a water bottle.</dd>
+          </div>
+          <div class="detail-list__row">
+            <dt>Accessibility</dt>
+            <dd>If you need step-free access or other support, tell us when you register so we can prepare.</dd>
+          </div>
+          <div class="detail-list__row">
+            <dt>Wi-Fi and power</dt>
+            <dd>Wi-Fi will be available on site. Bring a power adapter suited to your devices.</dd>
+          </div>
+          <div class="detail-list__row">
+            <dt>Registration desk</dt>
+            <dd>The desk opens on the morning of July 20. Bring your confirmation and a photo ID.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============================== ACCOMMODATION ============================== -->
+    <section class="content-section content-section--alt" id="accommodation" aria-labelledby="accommodation-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="accommodation-title">Accommodation guidance</h2>
+          <p class="section-intro">
+            Book early: July is a busy travel month. Choose a place based on how you plan to reach the venue each day.
+          </p>
+        </header>
+
+        <!-- PHP: partner hotels can be loaded from a `hotel` table (id, name, area, price_range, booking_url) -->
+        <ul class="info-grid" id="accommodation-list" data-source="hotels">
+          <li class="info-card" data-hotel-id="1">
+            <h3 class="info-card__title">Near the venue</h3>
+            <p class="info-card__text">Best for short walks and easy returns after evening sessions. [Partner hotel name to be added]</p>
+          </li>
+          <li class="info-card" data-hotel-id="2">
+            <h3 class="info-card__title">City center</h3>
+            <p class="info-card__text">More choice of restaurants and sights, with a short taxi or tram ride to the venue. [Hotel names to be added]</p>
+          </li>
+          <li class="info-card" data-hotel-id="3">
+            <h3 class="info-card__title">Student and budget options</h3>
+            <p class="info-card__text">University residences and guesthouses may be available for students. Contact us for current information.</p>
+          </li>
+        </ul>
+
+        <p class="note"><strong>Tip:</strong> mention AstroTech 2027 when you book, as some partners may offer a conference rate. Rates and links will be added once confirmed.</p>
+      </div>
+    </section>
+
+    <!-- ============================== CALL TO ACTION ============================== -->
+    <section class="cta-banner" id="join" aria-labelledby="join-title">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__content">
+          <h2 class="cta-banner__title" id="join-title">Questions about your trip?</h2>
+          <p class="cta-banner__text">Register for the conference, or contact the organizing team for travel help.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a class="btn btn--primary btn--large" href="registration.html">Register for the conference</a>
+          <a class="btn btn--secondary btn--large" href="contact.html">Contact the organizers</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container site-footer__grid">
+
+      <section class="site-footer__about" aria-labelledby="footer-about-title">
+        <h2 class="site-footer__title" id="footer-about-title">AstroTech 2027</h2>
+        <p>A conference on satellites, launch vehicles, space instrumentation, and experimental astrophysics.</p>
+      </section>
+
+      <nav class="site-footer__nav" aria-labelledby="footer-nav-title">
+        <h2 class="site-footer__title" id="footer-nav-title">Quick links</h2>
+        <ul class="site-footer__list">
+          <li><a href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li><a href="topics.html">Topics</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="site-footer__venue" aria-labelledby="footer-venue-title">
+        <h2 class="site-footer__title" id="footer-venue-title">Venue</h2>
+        <!-- PHP: address from the `conference` table -->
+        <address class="site-footer__address">
+          University Conference Center<br>
+          Constantine, Algeria<br>
+          <a href="venue.html">Directions and accommodation</a>
+        </address>
+        <p><time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time></p>
+      </section>
+
+      <nav class="site-footer__social" aria-labelledby="footer-social-title">
+        <h2 class="site-footer__title" id="footer-social-title">Follow us</h2>
+        <!-- Replace the hrefs with the conference's official accounts -->
+        <ul class="social-list">
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__legal container">
+      <p>&copy; <span id="footer-year">2027</span> AstroTech – University project. All rights reserved.</p>
+      <ul class="site-footer__legal-links">
+        <li><a href="legal-notice.html">Legal notice</a></li>
+        <li><a href="terms-of-use.html">Terms of use</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+      </ul>
+      <a class="site-footer__back-to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

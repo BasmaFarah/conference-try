@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Program – AstroTech 2027</title>
+  <meta name="description" content="Four-day scientific and technical program for AstroTech 2027 (July 20–23, 2027, Constantine, Algeria) covering satellites, propulsion, space instrumentation, and experimental physics laboratories.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="home.js" defer></script>
+</head>
+<body id="top" class="page page--program">
+
+<div class="space-bg">
+  <div class="nebula nebula-one"></div>
+  <div class="nebula nebula-two"></div>
+
+  <div class="stars stars-small"></div>
+  <div class="stars stars-medium"></div>
+  <div class="stars stars-large"></div>
+
+  <div class="shooting-star"></div>
+</div>
+
+<div class="constellation constellation-one">
+  <svg viewBox="0 0 400 300">
+    <g class="constellation-lines">
+      <path d="M40 80 L110 35 L175 90 L245 45 L330 100"/>
+      <path d="M110 35 L130 170 L210 210 L245 45"/>
+      <path d="M130 170 L55 245 L210 210 L300 260"/>
+    </g>
+
+    <g class="constellation-stars">
+      <circle cx="40" cy="80" r="3"/>
+      <circle cx="110" cy="35" r="4"/>
+      <circle cx="175" cy="90" r="3"/>
+      <circle cx="245" cy="45" r="4"/>
+      <circle cx="330" cy="100" r="3"/>
+      <circle cx="130" cy="170" r="3"/>
+      <circle cx="210" cy="210" r="4"/>
+      <circle cx="55" cy="245" r="3"/>
+      <circle cx="300" cy="260" r="3"/>
+    </g>
+  </svg>
+</div>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- ============================== HEADER ============================== -->
+<header class="site-header" id="site-header">
+  <div class="site-header__inner container">
+
+    <a class="brand" href="index.html" aria-label="AstroTech 2027 – Back to home">
+      <img class="brand__logo" src="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" alt="" width="50" height="50">
+      <span class="brand__text">
+        <span class="brand__name">AstroTech</span>
+        <span class="brand__edition">Conference 2027</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button"
+            aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__label">Menu</span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-nav-state="closed">
+      <ul class="main-nav__list">
+        <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="context-objectives.html">Context &amp; Objectives</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="topics.html">Topics</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="speakers.html">Speakers</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="program.html" aria-current="page">Program</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="venue.html">Venue</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Gallery</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="faq.html">FAQ</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact</a></li>
+        <li class="main-nav__item main-nav__item--cta">
+          <a class="btn btn--primary btn--small" href="registration.html">Registration</a>
+        </li>
+        <li class="main-nav__item main-nav__item--organizer">
+          <a class="btn btn--outline btn--small" href="login.html">Organizer Space</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content" tabindex="-1">
+
+  <!-- ============================== PAGE HEADER ============================== -->
+  <section class="page-hero" aria-labelledby="program-title">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb__item" aria-current="page">Program</li>
+        </ol>
+      </nav>
+
+      <p class="hero__theme">July 20 – July 23, 2027 &bull; Constantine, Algeria</p>
+      <h1 class="page-hero__title" id="program-title">Conference program</h1>
+      <p class="page-hero__subtitle">
+        Four days of plenary lectures, technical sessions, hands-on engineering workshops, and experimental
+        physics demonstrations connecting spaceflight systems with laboratory research.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================== SCHEDULE OVERVIEW ============================== -->
+  <section class="presentation" id="schedule" aria-labelledby="schedule-heading">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-title" id="schedule-heading">Four-day schedule</h2>
+        <p class="section-intro">
+          Sessions span small satellites and orbital systems, launch vehicles and propulsion, space instrumentation
+          and payloads, and astrophysics and experimental physics laboratories.
+        </p>
+      </header>
+
+      <!-- PHP: days and sessions can be rendered dynamically from the `program_session` table -->
+      <div class="program-days" id="program-days" data-source="program">
+
+        <!-- Day 1 -->
+        <article class="presentation__block timeline__item" id="day-1" aria-labelledby="day-1-title">
+          <h3 id="day-1-title">Day 1 – <time datetime="2027-07-20">July 20, 2027</time>: Opening &amp; Orbital Systems</h3>
+          <ul class="presentation__list">
+            <li><strong>09:00 – 10:15 (Main Auditorium):</strong> Opening ceremony, welcome remarks, and inaugural keynote on university-led space missions.</li>
+            <li><strong>10:45 – 12:30 (Track A – Hall 1):</strong> Small satellites and orbital systems — nanosatellite architectures, constellations, and orbital dynamics.</li>
+            <li><strong>14:00 – 15:45 (Track A – Hall 1):</strong> Attitude determination and control (ADCS), onboard power budgets, and space communications links.</li>
+            <li><strong>16:15 – 17:45 (Workshop Room B):</strong> Hands-on session — orbital link-budget and CubeSat subsystem trade-off simulation.</li>
+          </ul>
+        </article>
+
+        <!-- Day 2 -->
+        <article class="presentation__block timeline__item" id="day-2" aria-labelledby="day-2-title">
+          <h3 id="day-2-title">Day 2 – <time datetime="2027-07-21">July 21, 2027</time>: Launch Vehicles &amp; Propulsion</h3>
+          <ul class="presentation__list">
+            <li><strong>09:00 – 10:30 (Main Auditorium):</strong> Plenary session — light launchers, reusability challenges, and propulsion system design.</li>
+            <li><strong>11:00 – 12:45 (Track B – Hall 2):</strong> Launch vehicles and propulsion — rocket engine cycles, propellants, and flight mechanics.</li>
+            <li><strong>14:00 – 15:30 (Track B – Hall 2):</strong> Test-bench campaigns, thrust measurement, thermal loads, and safety qualification.</li>
+            <li><strong>16:00 – 17:45 (Hardware Bay):</strong> Student project showcase — small sounding-rocket and sounding-balloon flight concepts.</li>
+          </ul>
+        </article>
+
+        <!-- Day 3 -->
+        <article class="presentation__block timeline__item" id="day-3" aria-labelledby="day-3-title">
+          <h3 id="day-3-title">Day 3 – <time datetime="2027-07-22">July 22, 2027</time>: Space Instrumentation &amp; Payloads</h3>
+          <ul class="presentation__list">
+            <li><strong>09:00 – 10:30 (Main Auditorium):</strong> Keynote — miniaturizing scientific payloads from laboratory prototypes to orbital flight.</li>
+            <li><strong>11:00 – 12:45 (Track C – Hall 1):</strong> Space instrumentation and payloads — sensors, photon/particle detectors, and onboard optics.</li>
+            <li><strong>14:00 – 15:30 (Track C – Hall 2):</strong> Radiation-hardened electronics, fault tolerance, and space-environment qualification testing.</li>
+            <li><strong>16:00 – 17:45 (Lab Demo Room):</strong> Practical workshop — optical alignment, calibration workflows, and telemetry data acquisition.</li>
+          </ul>
+        </article>
+
+        <!-- Day 4 -->
+        <article class="presentation__block timeline__item" id="day-4" aria-labelledby="day-4-title">
+          <h3 id="day-4-title">Day 4 – <time datetime="2027-07-23">July 23, 2027</time>: Experimental Physics Labs &amp; Closing</h3>
+          <ul class="presentation__list">
+            <li><strong>09:00 – 10:45 (Track D – Hall 1):</strong> Astrophysics and experimental physics laboratories — cosmology, astroparticles, plasmas, and cryogenics.</li>
+            <li><strong>11:15 – 12:45 (Track D – Hall 2):</strong> Ground test benches and laboratory simulation of extreme astrophysical and orbital environments.</li>
+            <li><strong>14:15 – 15:45 (Main Auditorium):</strong> Round table — bridging universities, research laboratories, start-ups, and space industry.</li>
+            <li><strong>16:00 – 17:00 (Main Auditorium):</strong> Student presentation highlights, awards, and closing remarks for AstroTech 2027.</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <!-- Format cards -->
+      <article class="presentation__block" id="session-formats" aria-labelledby="formats-title">
+        <h3 id="formats-title">Session formats</h3>
+        <ul class="topic-grid">
+          <li class="topic-card info-card">
+            <h4 class="topic-card__title">Plenary &amp; Keynote Talks</h4>
+            <p class="topic-card__text">Broad scientific and engineering perspectives on spaceflight systems, instrumentation, and laboratory research.</p>
+          </li>
+          <li class="topic-card info-card">
+            <h4 class="topic-card__title">Technical Track Sessions</h4>
+            <p class="topic-card__text">Focused presentations and discussions across the four core conference tracks.</p>
+          </li>
+          <li class="topic-card info-card">
+            <h4 class="topic-card__title">Hands-On Workshops</h4>
+            <p class="topic-card__text">Practical training for Master and PhD students on design tools, test benches, and experimental methods.</p>
+          </li>
+          <li class="topic-card info-card">
+            <h4 class="topic-card__title">Hardware &amp; Student Demos</h4>
+            <p class="topic-card__text">Live demonstrations of CubeSat subsystems, payloads, detectors, and student mission prototypes.</p>
+          </li>
+        </ul>
+        <p class="presentation__more">
+          <a href="speakers.html">Explore speakers</a> &bull; <a href="registration.html">Register for the conference</a>
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="site-footer" id="site-footer">
+  <div class="container site-footer__grid">
+
+    <section class="site-footer__about" aria-labelledby="footer-about-title">
+      <h2 class="site-footer__title" id="footer-about-title">AstroTech 2027</h2>
+      <p>A conference on satellites, launch vehicles, space instrumentation, and experimental astrophysics.</p>
+    </section>
+
+    <nav class="site-footer__nav" aria-labelledby="footer-nav-title">
+      <h2 class="site-footer__title" id="footer-nav-title">Quick links</h2>
+      <ul class="site-footer__list">
+        <li><a href="context-objectives.html">Context &amp; Objectives</a></li>
+        <li><a href="topics.html">Topics</a></li>
+        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="program.html" aria-current="page">Program</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="site-footer__venue" aria-labelledby="footer-venue-title">
+      <h2 class="site-footer__title" id="footer-venue-title">Venue</h2>
+      <address class="site-footer__address">
+        University Conference Center<br>
+        Constantine, Algeria<br>
+        <a href="venue.html">Directions and accommodation</a>
+      </address>
+      <p><time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time></p>
+    </section>
+
+    <nav class="site-footer__social" aria-labelledby="footer-social-title">
+      <h2 class="site-footer__title" id="footer-social-title">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="site-footer__legal container">
+    <p>&copy; <span id="footer-year">2027</span> AstroTech – University project. All rights reserved.</p>
+    <ul class="site-footer__legal-links">
+      <li><a href="legal-notice.html">Legal notice</a></li>
+      <li><a href="terms-of-use.html">Terms of use</a></li>
+      <li><a href="privacy-policy.html">Privacy policy</a></li>
+    </ul>
+    <a class="site-footer__back-to-top" href="#top">Back to top</a>
+  </div>
+</footer>
+
+</body>
+</html>

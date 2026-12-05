@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AstroTech 2027 – Conference on Space Systems and Experimental Astrophysics</title>
+  <meta name="description" content="AstroTech 2027: a scientific and technological conference on satellites, launch vehicles, space instrumentation, and astrophysics and experimental physics laboratories.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="home.js"></script>
+</head>
+<body id="top" class="page page--home">
+
+<div class="space-bg">
+    <div class="nebula nebula-one"></div>
+    <div class="nebula nebula-two"></div>
+
+    <div class="stars stars-small"></div>
+    <div class="stars stars-medium"></div>
+    <div class="stars stars-large"></div>
+
+    <div class="shooting-star"></div>
+</div>
+
+<div class="constellation constellation-one">
+    <svg viewBox="0 0 400 300">
+        <g class="constellation-lines">
+            <path d="M40 80 L110 35 L175 90 L245 45 L330 100"/>
+            <path d="M110 35 L130 170 L210 210 L245 45"/>
+            <path d="M130 170 L55 245 L210 210 L300 260"/>
+        </g>
+
+        <g class="constellation-stars">
+            <circle cx="40" cy="80" r="3"/>
+            <circle cx="110" cy="35" r="4"/>
+            <circle cx="175" cy="90" r="3"/>
+            <circle cx="245" cy="45" r="4"/>
+            <circle cx="330" cy="100" r="3"/>
+            <circle cx="130" cy="170" r="3"/>
+            <circle cx="210" cy="210" r="4"/>
+            <circle cx="55" cy="245" r="3"/>
+            <circle cx="300" cy="260" r="3"/>
+        </g>
+    </svg>
+</div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+
+      <a class="brand" href="index.html" aria-label="AstroTech 2027 – Back to home">
+        <!-- Decorative logo: the brand name is already provided as text next to it -->
+        <img class="brand__logo" src="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" alt="" width="50" height="50">
+        <span class="brand__text">
+          <span class="brand__name">AstroTech</span>
+          <span class="brand__edition">Conference 2027</span>
+        </span>
+      </a>
+
+      <!-- JS/jQuery: toggle aria-expanded on this button and the "is-open" class on #main-nav -->
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-nav-state="closed">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="topics.html">Topics</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="speakers.html">Speakers</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="program.html">Program</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="venue.html">Venue</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Gallery</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="faq.html">FAQ</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact</a></li>
+          <li class="main-nav__item main-nav__item--cta">
+            <a class="btn btn--primary btn--small" href="registration.html">Registration</a>
+          </li>
+          <li class="main-nav__item main-nav__item--organizer">
+          
+            <a class="btn btn--outline btn--small" href="login.html">Organizer Space</a>
+          </li>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ============================== HERO BANNER ============================== -->
+    <section class="hero" id="overview" aria-labelledby="hero-title">
+      <div class="hero__inner container">
+
+        <div class="hero__content">
+          <p class="hero__theme">welcome</p>
+
+          <h1 class="hero__title" id="hero-title">
+            AstroTech 2027
+            <span class="hero__subtitle">International conference on space technologies and experimental physics</span>
+          </h1>
+
+          <!-- PHP: replace with values from the `conference` table (start_date, end_date, venue) -->
+          <ul class="hero__facts" aria-label="Key conference information">
+            <li class="hero__fact">
+              <span class="hero__fact-label">Dates</span>
+              <time class="hero__fact-value" id="conference-start" datetime="2027-07-20">July 20, 2027</time>
+              to
+              <time class="hero__fact-value" id="conference-end" datetime="2027-07-23">July 23, 2027</time>
+            </li>
+            <li class="hero__fact">
+              <span class="hero__fact-label">Venue</span>
+              <span class="hero__fact-value" id="conference-venue">University Conference Center</span>,
+              <span class="hero__fact-city" id="conference-city">Constantine, Algeria</span>
+            </li>
+          </ul>
+
+          <p class="hero__description" id="conference-description">
+            Three days bringing together students, researchers, and engineers around satellite design,
+            launch systems, onboard instruments, and laboratory experiments
+            that prepare tomorrow's space missions.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--large" href="registration.html">Register for the conference</a>
+            <a class="btn btn--secondary btn--large" href="program.html">View the program</a>
+          </div>
+        </div>
+
+        <!-- Countdown: JS/jQuery reads data-countdown-target (ISO 8601) and updates the display every second -->
+        <aside class="countdown" id="countdown"
+               aria-labelledby="countdown-title"
+               data-countdown-target="2027-07-20T09:00:00+01:00"
+               data-countdown-finished-message="The conference has started!">
+          <h2 class="countdown__title" id="countdown-title">Launch in</h2>
+
+          <!-- role="timer" with aria-live="off": screen readers do not announce every second -->
+          <div class="countdown__grid" role="timer" aria-live="off">
+            <div class="countdown__unit">
+              <span class="countdown__value" id="countdown-days" data-unit="days">00</span>
+              <span class="countdown__label">Days</span>
+            </div>
+            <div class="countdown__unit">
+              <span class="countdown__value" id="countdown-hours" data-unit="hours">00</span>
+              <span class="countdown__label">Hours</span>
+            </div>
+            <div class="countdown__unit">
+              <span class="countdown__value" id="countdown-minutes" data-unit="minutes">00</span>
+              <span class="countdown__label">Minutes</span>
+            </div>
+            <div class="countdown__unit">
+              <span class="countdown__value" id="countdown-seconds" data-unit="seconds">00</span>
+              <span class="countdown__label">Seconds</span>
+            </div>
+          </div>
+
+          <!-- JS: message announced to screen readers (once per minute or when the countdown ends) -->
+          <p class="countdown__status visually-hidden" id="countdown-status" role="status" aria-live="polite"></p>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ============================== DETAILED PRESENTATION ============================== -->
+    <section class="presentation" id="presentation" aria-labelledby="presentation-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="presentation-title">About the conference</h2>
+          <p class="section-intro">
+            AstroTech brings together the research and industry communities around the systems
+            that fly in orbit and the laboratories that validate them.
+          </p>
+        </header>
+
+        <article class="presentation__block" id="context" aria-labelledby="context-title">
+          <h3 id="context-title">Context</h3>
+          <p>
+            Access to space is no longer reserved for large agencies: nanosatellites and microsatellites,
+            light and reusable launch vehicles, and instrument miniaturization have opened the door to
+            new players, including universities. At the same time, astrophysics and experimental physics
+            laboratories are developing detectors, test benches, and analysis methods that are
+            increasingly demanding.
+          </p>
+          <p>
+            AstroTech connects these two worlds: orbital systems and propulsion on one side,
+            scientific measurement and precision instrumentation on the other.
+          </p>
+        </article>
+
+        <article class="presentation__block" id="objectives" aria-labelledby="objectives-title">
+          <h3 id="objectives-title">Scientific and educational objectives</h3>
+          <ul class="presentation__list">
+            <li>Share recent advances in satellite design, propulsion, and payloads.</li>
+            <li>Compare laboratory experimental results with the constraints of space missions.</li>
+            <li>Train students through invited talks, hands-on workshops, and hardware demonstrations.</li>
+            <li>Foster collaboration between universities, research centers, and industry.</li>
+            <li>Encourage student projects such as CubeSats and small sounding-balloon or sounding-rocket missions.</li>
+          </ul>
+        </article>
+
+        <article class="presentation__block" id="target-audience" aria-labelledby="audience-title">
+          <h3 id="audience-title">Target audience</h3>
+          <ul class="audience-list">
+            <li class="audience-list__item"><strong>Students</strong> at master's and doctoral level (aerospace, physics, electronics, embedded computing).</li>
+            <li class="audience-list__item"><strong>Researchers</strong> in astrophysics, experimental physics, and engineering sciences.</li>
+            <li class="audience-list__item"><strong>Academics</strong> and program directors.</li>
+            <li class="audience-list__item"><strong>Industry professionals</strong>: engineers, start-ups, and space equipment suppliers.</li>
+          </ul>
+        </article>
+
+        <article class="presentation__block" id="topics" aria-labelledby="topics-title">
+          <h3 id="topics-title">Conference topics and tracks</h3>
+          <!-- PHP: list can be populated from the `topic` table (id, title, description, icon) -->
+          <ul class="topic-grid" id="topic-list" data-source="topics">
+            <li class="topic-card" data-topic-id="1">
+              <h4 class="topic-card__title">Small satellites and orbital systems</h4>
+              <p class="topic-card__text">Nanosatellites, constellations, orbital dynamics, attitude control, power, and communications.</p>
+            </li>
+            <li class="topic-card" data-topic-id="2">
+              <h4 class="topic-card__title">Launch vehicles and propulsion</h4>
+              <p class="topic-card__text">Rocket engines, light launchers, reusability, propellants, and test-bench campaigns.</p>
+            </li>
+            <li class="topic-card" data-topic-id="3">
+              <h4 class="topic-card__title">Space instrumentation and payloads</h4>
+              <p class="topic-card__text">Sensors, detectors, onboard optics, radiation-hardened electronics, and space environment qualification.</p>
+            </li>
+            <li class="topic-card" data-topic-id="4">
+              <h4 class="topic-card__title">Astrophysics and experimental physics laboratories</h4>
+              <p class="topic-card__text">Observational cosmology, astroparticle physics, plasmas, cryogenics, and laboratory simulation.</p>
+            </li>
+          </ul>
+          <p class="presentation__more"><a href="topics.html">See topic details</a></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== ORGANIZING COMMITTEE ============================== -->
+    <section class="team" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="team-title">Organizing committee</h2>
+          <p class="section-intro">Hover to reveal extra info downward, and click a card to flip for full details.</p>
+        </header>
+
+        <!--
+          PHP: loop over the `committee_member` table (id, name, role, institution, photo)
+          or JS: AJAX request to api/committee.php, then clone #team-member-template into #team-list.
+          Photo fallback: src points to the default image; data-photo-src holds the real photo,
+          which JS can preload and swap in if the file exists.
+        -->
+        <ul class="team-grid" id="team-list" data-source="committee">
+
+          <li class="team-card" data-member-id="1" tabindex="0" role="button" aria-pressed="false" aria-label="View full details for First Last, Committee chair">
+            <div class="team-card__inner">
+              <div class="team-card__front">
+                <figure class="team-card__figure">
+                  <img class="team-card__photo"
+                       src="assets/img/team/placeholder-avatar.svg"
+                       data-photo-src="uploads/team/member-1.jpg"
+                       alt="Portrait of First Last, chair of the organizing committee"
+                       width="200" height="200" loading="lazy">
+                  <figcaption class="team-card__caption">
+                    <h3 class="team-card__name" data-field="name">First Last</h3>
+                    <p class="team-card__role" data-field="role">Committee chair</p>
+                    <p class="team-card__institution" data-field="institution">Institution or laboratory</p>
+                  </figcaption>
+                </figure>
+
+                <div class="team-card__hover-extra">
+                  <p class="team-card__hover-summary">
+                    Coordinates overall committee operations, space research partnerships, and keynote sessions.
+                  </p>
+                  <span class="team-card__more-hint" aria-hidden="true">More Info &#8631;</span>
+                </div>
+              </div>
+
+              <div class="team-card__back">
+                <div class="team-card__back-header">
+                  <h3 class="team-card__back-name">First Last</h3>
+                  <p class="team-card__back-role">Committee chair</p>
+                </div>
+                <p class="team-card__bio">
+                  Leads strategic coordination for AstroTech 2027, connecting university research teams, orbital hardware engineers, and scientific sessions.
+                </p>
+                <ul class="team-card__details">
+                  <li><strong>Lab:</strong> Orbital &amp; Space Systems Lab</li>
+                  <li><strong>Focus:</strong> Small Satellites &amp; Mission Architecture</li>
+                  <li><strong>Contact:</strong> chair@astrotech2027.org</li>
+                </ul>
+                <span class="team-card__back-hint" aria-hidden="true">&#8617; Click to flip back</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="team-card" data-member-id="2" tabindex="0" role="button" aria-pressed="false" aria-label="View full details for First Last, Scientific program chair">
+            <div class="team-card__inner">
+              <div class="team-card__front">
+                <figure class="team-card__figure">
+                  <img class="team-card__photo"
+                       src="assets/img/team/placeholder-avatar.svg"
+                       data-photo-src="uploads/team/member-2.jpg"
+                       alt="Portrait of First Last, scientific program chair"
+                       width="200" height="200" loading="lazy">
+                  <figcaption class="team-card__caption">
+                    <h3 class="team-card__name" data-field="name">First Last</h3>
+                    <p class="team-card__role" data-field="role">Scientific program chair</p>
+                    <p class="team-card__institution" data-field="institution">Institution or laboratory</p>
+                  </figcaption>
+                </figure>
+
+                <div class="team-card__hover-extra">
+                  <p class="team-card__hover-summary">
+                    Oversees technical tracks, astrophysics workshops, and experimental physics demonstrations.
+                  </p>
+                  <span class="team-card__more-hint" aria-hidden="true">More Info &#8631;</span>
+                </div>
+              </div>
+
+              <div class="team-card__back">
+                <div class="team-card__back-header">
+                  <h3 class="team-card__back-name">First Last</h3>
+                  <p class="team-card__back-role">Scientific program chair</p>
+                </div>
+                <p class="team-card__bio">
+                  Shapes the scientific agenda across space instrumentation, detector calibration, and observational astrophysics laboratories.
+                </p>
+                <ul class="team-card__details">
+                  <li><strong>Lab:</strong> Astrophysics &amp; Detector Physics Lab</li>
+                  <li><strong>Focus:</strong> Space Payloads &amp; Experimental Physics</li>
+                  <li><strong>Contact:</strong> program@astrotech2027.org</li>
+                </ul>
+                <span class="team-card__back-hint" aria-hidden="true">&#8617; Click to flip back</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="team-card" data-member-id="3" tabindex="0" role="button" aria-pressed="false" aria-label="View full details for First Last, Logistics coordinator">
+            <div class="team-card__inner">
+              <div class="team-card__front">
+                <figure class="team-card__figure">
+                  <img class="team-card__photo"
+                       src="assets/img/team/placeholder-avatar.svg"
+                       data-photo-src="uploads/team/member-3.jpg"
+                       alt="Portrait of First Last, logistics coordinator"
+                       width="200" height="200" loading="lazy">
+                  <figcaption class="team-card__caption">
+                    <h3 class="team-card__name" data-field="name">First Last</h3>
+                    <p class="team-card__role" data-field="role">Logistics coordinator</p>
+                    <p class="team-card__institution" data-field="institution">Institution or laboratory</p>
+                  </figcaption>
+                </figure>
+
+                <div class="team-card__hover-extra">
+                  <p class="team-card__hover-summary">
+                    Manages venue setup, hardware exhibition spaces, and participant flow on site.
+                  </p>
+                  <span class="team-card__more-hint" aria-hidden="true">More Info &#8631;</span>
+                </div>
+              </div>
+
+              <div class="team-card__back">
+                <div class="team-card__back-header">
+                  <h3 class="team-card__back-name">First Last</h3>
+                  <p class="team-card__back-role">Logistics coordinator</p>
+                </div>
+                <p class="team-card__bio">
+                  Coordinates auditoriums, technical test displays, visitor access, and on-site schedules throughout all conference days.
+                </p>
+                <ul class="team-card__details">
+                  <li><strong>Lab:</strong> Aerospace Operations &amp; Systems</li>
+                  <li><strong>Focus:</strong> Venue, Hardware Stands &amp; Operations</li>
+                  <li><strong>Contact:</strong> logistics@astrotech2027.org</li>
+                </ul>
+                <span class="team-card__back-hint" aria-hidden="true">&#8617; Click to flip back</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="team-card" data-member-id="4" tabindex="0" role="button" aria-pressed="false" aria-label="View full details for First Last, Communications coordinator">
+            <div class="team-card__inner">
+              <div class="team-card__front">
+                <figure class="team-card__figure">
+                  <img class="team-card__photo"
+                       src="assets/img/team/placeholder-avatar.svg"
+                       data-photo-src="uploads/team/member-4.jpg"
+                       alt="Portrait of First Last, communications coordinator"
+                       width="200" height="200" loading="lazy">
+                  <figcaption class="team-card__caption">
+                    <h3 class="team-card__name" data-field="name">First Last</h3>
+                    <p class="team-card__role" data-field="role">Communications coordinator</p>
+                    <p class="team-card__institution" data-field="institution">Institution or laboratory</p>
+                  </figcaption>
+                </figure>
+
+                <div class="team-card__hover-extra">
+                  <p class="team-card__hover-summary">
+                    Handles announcements, student outreach, media coverage, and partner visibility.
+                  </p>
+                  <span class="team-card__more-hint" aria-hidden="true">More Info &#8631;</span>
+                </div>
+              </div>
+
+              <div class="team-card__back">
+                <div class="team-card__back-header">
+                  <h3 class="team-card__back-name">First Last</h3>
+                  <p class="team-card__back-role">Communications coordinator</p>
+                </div>
+                <p class="team-card__bio">
+                  Drives public outreach, academic announcements, press updates, and engagement across student and research communities.
+                </p>
+                <ul class="team-card__details">
+                  <li><strong>Lab:</strong> Science Outreach &amp; Media Unit</li>
+                  <li><strong>Focus:</strong> Outreach, Press &amp; Community</li>
+                  <li><strong>Contact:</strong> comms@astrotech2027.org</li>
+                </ul>
+                <span class="team-card__back-hint" aria-hidden="true">&#8617; Click to flip back</span>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <!-- Template for dynamic injection by JS/jQuery (not rendered by the browser) -->
+        <template id="team-member-template">
+          <li class="team-card" data-member-id="" tabindex="0" role="button" aria-pressed="false">
+            <div class="team-card__inner">
+              <div class="team-card__front">
+                <figure class="team-card__figure">
+                  <!-- JS: set src and alt (e.g. "Portrait of [name], [role]") -->
+                  <img class="team-card__photo" src="assets/img/team/placeholder-avatar.svg"
+                       alt="" width="200" height="200" loading="lazy">
+                  <figcaption class="team-card__caption">
+                    <h3 class="team-card__name" data-field="name"></h3>
+                    <p class="team-card__role" data-field="role"></p>
+                    <p class="team-card__institution" data-field="institution"></p>
+                  </figcaption>
+                </figure>
+                <div class="team-card__hover-extra">
+                  <p class="team-card__hover-summary" data-field="summary"></p>
+                  <span class="team-card__more-hint" aria-hidden="true">More Info &#8631;</span>
+                </div>
+              </div>
+              <div class="team-card__back">
+                <div class="team-card__back-header">
+                  <h3 class="team-card__back-name" data-field="name"></h3>
+                  <p class="team-card__back-role" data-field="role"></p>
+                </div>
+                <p class="team-card__bio" data-field="bio"></p>
+                <ul class="team-card__details">
+                  <li><strong>Lab:</strong> <span data-field="lab"></span></li>
+                  <li><strong>Focus:</strong> <span data-field="focus"></span></li>
+                  <li><strong>Contact:</strong> <span data-field="contact"></span></li>
+                </ul>
+                <span class="team-card__back-hint" aria-hidden="true">&#8617; Click to flip back</span>
+              </div>
+            </div>
+          </li>
+        </template>
+
+        <!-- JS: remove the hidden attribute if the database returns no members -->
+        <p class="team__empty" id="team-empty" hidden>The organizing committee will be announced soon.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container site-footer__grid">
+
+      <section class="site-footer__about" aria-labelledby="footer-about-title">
+        <h2 class="site-footer__title" id="footer-about-title">AstroTech 2027</h2>
+        <p>A conference on satellites, launch vehicles, space instrumentation, and experimental astrophysics.</p>
+      </section>
+
+      <nav class="site-footer__nav" aria-labelledby="footer-nav-title">
+        <h2 class="site-footer__title" id="footer-nav-title">Quick links</h2>
+        <ul class="site-footer__list">
+          <li><a href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li><a href="topics.html">Topics</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="site-footer__venue" aria-labelledby="footer-venue-title">
+        <h2 class="site-footer__title" id="footer-venue-title">Venue</h2>
+        <!-- PHP: address from the `conference` table -->
+        <address class="site-footer__address">
+          University Conference Center<br>
+          Constantine, Algeria<br>
+          <a href="venue.html">Directions and accommodation</a>
+        </address>
+        <p><time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time></p>
+      </section>
+
+      <nav class="site-footer__social" aria-labelledby="footer-social-title">
+        <h2 class="site-footer__title" id="footer-social-title">Follow us</h2>
+        <!-- Replace the hrefs with the conference's official accounts -->
+        <ul class="social-list">
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__legal container">
+      <p>&copy; <span id="footer-year">2027</span> AstroTech – University project. All rights reserved.</p>
+      <ul class="site-footer__legal-links">
+        <li><a href="legal-notice.html">Legal notice</a></li>
+        <li><a href="terms-of-use.html">Terms of use</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+      </ul>
+      <a class="site-footer__back-to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Scripts to add next: jQuery, then assets/js/main.js (mobile menu, countdown, committee loading) -->
+</body>
+</html>

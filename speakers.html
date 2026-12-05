@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speakers – AstroTech 2027</title>
+  <meta name="description" content="Invited speakers and scientific contributors at AstroTech 2027, across small satellites, propulsion, space instrumentation, and experimental astrophysics.">
+  <meta name="theme-color" content="#100D27">
+  <link rel="icon" href="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="home.js" defer></script>
+  <script src="speakersfil.js" defer></script>
+</head>
+<body id="top" class="page page--speakers">
+
+  <!-- Animated space background (styles live in style.css) -->
+  <div class="space-bg" aria-hidden="true">
+    <div class="constellation constellation-one">
+      <svg viewBox="0 0 400 260" focusable="false">
+        <polyline class="constellation-lines" points="30,200 110,140 190,170 260,90 340,60"/>
+        <polyline class="constellation-lines" points="190,170 230,230 300,200"/>
+        <g class="constellation-stars">
+          <circle cx="30" cy="200" r="3"/>
+          <circle cx="110" cy="140" r="4"/>
+          <circle cx="190" cy="170" r="3"/>
+          <circle cx="260" cy="90" r="4"/>
+          <circle cx="340" cy="60" r="3"/>
+          <circle cx="230" cy="230" r="3"/>
+          <circle cx="300" cy="200" r="4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+
+      <a class="brand" href="index.html" aria-label="AstroTech 2027 – Back to home">
+        <!-- Decorative logo: the brand name is already provided as text next to it -->
+        <img class="brand__logo" src="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" alt="" width="40" height="40">
+        <span class="brand__text">
+          <span class="brand__name">AstroTech</span>
+          <span class="brand__edition">Conference 2027</span>
+        </span>
+      </a>
+
+      <!-- main.js toggles aria-expanded on this button and the "is-open" class on #main-nav -->
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-nav-state="closed">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="topics.html">Topics</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="speakers.html" aria-current="page">Speakers</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="program.html">Program</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="venue.html">Venue</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Gallery</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="faq.html">FAQ</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact</a></li>
+          <li class="main-nav__item main-nav__item--cta">
+            <a class="btn btn--primary btn--small" href="registration.html">Registration</a>
+          </li>
+          <li class="main-nav__item main-nav__item--organizer">
+            <a class="btn btn--outline btn--small" href="login.html">Organizer Space</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ============================== PAGE INTRO ============================== -->
+    <section class="page-hero" id="overview" aria-labelledby="page-title">
+      <div class="container">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb__item" aria-current="page">Speakers</li>
+          </ol>
+        </nav>
+
+        <p class="page-hero__theme">International Conference on Space Systems and Experimental Astrophysics</p>
+
+        <h1 class="page-hero__title" id="page-title">Speakers</h1>
+
+        <p class="page-hero__lead">
+          Invited speakers and scientific contributors from universities, research laboratories,
+          and industry will present their work across the four tracks of AstroTech 2027.
+        </p>
+
+        <!-- PHP: values can come from the `conference` table (start_date, end_date, venue) -->
+        <ul class="page-hero__facts" aria-label="Key conference information">
+          <li class="page-hero__fact">
+            <span class="page-hero__fact-label">Dates</span>
+            <time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time>
+          </li>
+          <li class="page-hero__fact">
+            <span class="page-hero__fact-label">Venue</span>
+            University Conference Center, Constantine, Algeria
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== FILTERS ============================== -->
+    <section class="speaker-filters" id="speaker-filters" aria-labelledby="filters-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="filters-title">Filter speakers</h2>
+
+        <!--
+          JS/PHP hooks:
+          - Track buttons use data-filter-track (all | satellites | propulsion | instrumentation | physics)
+          - The type select uses data-filter-type (all | invited | contributor)
+          - The search input uses data-filter-search
+          - Each card in #speaker-list carries data-track and data-type
+          PHP alternative: submit the same values as GET parameters to speakers.php and render the matching cards.
+        -->
+        <div class="filter-bar" id="filter-bar">
+
+          <div class="filter-bar__group" role="group" aria-labelledby="filter-track-label">
+            <span class="filter-bar__label" id="filter-track-label">Track</span>
+            <div class="filter-bar__chips">
+              <button class="chip is-active" type="button" data-filter-track="all" aria-pressed="true">All tracks</button>
+              <button class="chip" type="button" data-filter-track="satellites" aria-pressed="false">Small satellites</button>
+              <button class="chip" type="button" data-filter-track="propulsion" aria-pressed="false">Propulsion</button>
+              <button class="chip" type="button" data-filter-track="instrumentation" aria-pressed="false">Instrumentation</button>
+              <button class="chip" type="button" data-filter-track="physics" aria-pressed="false">Astrophysics and physics</button>
+            </div>
+          </div>
+
+          <div class="filter-bar__fields">
+            <div class="field">
+              <label class="field__label" for="filter-type">Speaker type</label>
+              <select class="field__control" id="filter-type" data-filter-type>
+                <option value="all">All speakers</option>
+                <option value="invited">Invited speakers</option>
+                <option value="contributor">Scientific contributors</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="filter-search">Search</label>
+              <input class="field__control" id="filter-search" type="search" data-filter-search
+                     placeholder="Name, institution, or talk title" autocomplete="off">
+            </div>
+          </div>
+
+          <!-- JS: update with the number of visible speakers, e.g. "8 speakers shown" -->
+          <p class="filter-bar__count" id="speaker-count" role="status" aria-live="polite">8 speakers shown</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SPEAKER LIST ============================== -->
+    <section class="content-section speakers" id="speakers" aria-labelledby="speakers-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="speakers-title">Invited speakers and contributors</h2>
+          <p class="section-intro">
+            The list is updated as the program is confirmed. Names and talks below are placeholders until the final line-up is published.
+          </p>
+        </header>
+
+        <!--
+          PHP: loop over the `speaker` table (id, full_name, role, institution, track, type, talk_title, abstract, photo)
+          or JS: AJAX request to api/speakers.php, then clone #speaker-card-template into #speaker-list.
+          Photo fallback: src points to the default image; data-photo-src holds the real photo,
+          which main.js can preload and swap in if the file exists.
+        -->
+        <ul class="speaker-grid" id="speaker-list" data-source="speakers">
+
+          <!-- Track 1: Small satellites and orbital systems -->
+          <li class="speaker-card" data-speaker-id="1" data-track="satellites" data-type="invited">
+            <article class="speaker-card__inner" aria-labelledby="speaker-1-name">
+              <header class="speaker-card__header">
+                <img class="speaker-card__photo"
+                     src="assets/img/team/placeholder-avatar.svg"
+                     data-photo-src="uploads/speakers/speaker-1.jpg"
+                     alt="Portrait of Dr. First Last, professor of space systems engineering"
+                     width="96" height="96" loading="lazy">
+                <div class="speaker-card__identity">
+                  <h3 class="speaker-card__name" id="speaker-1-name" data-field="name">Dr. First Last</h3>
+                  <p class="speaker-card__role" data-field="role">Professor of Space Systems Engineering</p>
+                  <p class="speaker-card__institution" data-field="institution">Space Systems Laboratory</p>
+                </div>
+              </header>
+              <ul class="speaker-card__badges" aria-label="Speaker categories">
+                <li class="badge badge--track" data-track-badge="satellites">Small satellites</li>
+                <li class="badge badge--type">Invited speaker</li>
+              </ul>
+              <h4 class="speaker-card__talk" data-field="talk_title">Two years in orbit: what a university CubeSat taught us</h4>
+              <p class="speaker-card__abstract" data-field="abstract">
+                A review of design choices, anomalies, and operations of a student-built CubeSat,
+                with practical advice for teams preparing a first mission.
+              </p>
+            </article>
+          </li>
+
+          <li class="speaker-card" data-speaker-id="2" data-track="satellites" data-type="contributor">
+            <article class="speaker-card__inner" aria-labelledby="speaker-2-name">
+              <header class="speaker-card__header">
+                <img class="speaker-card__photo"
+                     src="assets/img/team/placeholder-avatar.svg"
+                     data-photo-src="uploads/speakers/speaker-2.jpg"
+                     alt="Portrait of Dr. First Last, researcher in attitude control"
+                     width="96" height="96" loading="lazy">
+                <div class="speaker-card__identity">
+                  <h3 class="speaker-card__name" id="speaker-2-name" data-field="name">Dr. First Last</h3>
+                  <p class="speaker-card__role" data-field="role">Researcher, Guidance and Control</p>
+                  <p class="speaker-card__institution" data-field="institution">Aerospace Research Center</p>
+                </div>
+              </header>
+              <ul class="speaker-card__badges" aria-label="Speaker categories">
+                <li class="badge badge--track" data-track-badge="satellites">Small satellites</li>
+                <li class="badge badge--type">Scientific contributor</li>
+              </ul>
+              <h4 class="speaker-card__talk" data-field="talk_title">Low-cost attitude control for nanosatellites in low Earth orbit</h4>
+              <p class="speaker-card__abstract" data-field="abstract">
+                Comparison of magnetorquer and reaction-wheel strategies, with simulation and
+                ground-test results for pointing accuracy on a 3U platform.
+              </p>
+            </article>
+          </li>
+
+          <!-- Track 2: Launch vehicles and propulsion -->
+          <li class="speaker-card" data-speaker-id="3" data-track="propulsion" data-type="invited">
+            <article class="speaker-card__inner" aria-labelledby="speaker-3-name">
+              <header class="speaker-card__header">
+                <img class="speaker-card__photo"
+                     src="assets/img/team/placeholder-avatar.svg"
+                     data-photo-src="uploads/speakers/speaker-3.jpg"
+                     alt="Portrait of Dr. First Last, propulsion engineer"
+                     width="96" height="96" loading="lazy">
+                <div class="speaker-card__identity">
+                  <h3 class="speaker-card__name" id="speaker-3-name" data-field="name">Dr. First Last</h3>
+                  <p class="speaker-card__role" data-field="role">Chief Propulsion Engineer</p>
+                  <p class="speaker-card__institution" data-field="institution">Launch Systems Company</p>
+                </div>
+              </header>
+              <ul class="speaker-card__badges" aria-label="Speaker categories">
+                <li class="badge badge--track" data-track-badge="propulsion">Propulsion</li>
+                <li class="badge badge--type">Invited speaker</li>
+              </ul>
+              <h4 class="speaker-card__talk" data-field="talk_title">Designing a light launcher for frequent and affordable access</h4>
+              <p class="speaker-card__abstract" data-field="abstract">
+                An overview of the engineering trade-offs behind a small launch vehicle, from engine
+                cycle selection to staging and the economics of frequent flights.
+              </p>
+            </article>
+          </li>
+
+          <li class="speaker-card" data-speaker-id="4" data-track="propulsion" data-type="contributor">
+            <article class="speaker-card__inner" aria-labelledby="speaker-4-name">
+              <header class="speaker-card__header">
+                <img class="speaker-card__photo"
+                     src="assets/img/team/placeholder-avatar.svg"
+                     data-photo-src="uploads/speakers/speaker-4.jpg"
+                     alt="Portrait of Dr. First Last, researcher in combustion"
+                     width="96" height="96" loading="lazy">
+                <div class="speaker-card__identity">
+                  <h3 class="speaker-card__name" id="speaker-4-name" data-field="name">Dr. First Last</h3>
+                  <p class="speaker-card__role" data-field="role">Associate Professor, Combustion and Propulsion</p>
+                  <p class="speaker-card__institution" data-field="institution">Propulsion Test Laboratory</p>
+                </div>
+              </header>
+              <ul class="speaker-card__badges" aria-label="Speaker categories">
+                <li class="badge badge--track" data-track-badge="propulsion">Propulsion</li>
+                <li class="badge badge--type">Scientific contributor</li>
+              </ul>
+              <h4 class="speaker-card__talk" data-field="talk_title">Static-fire campaigns for a green-propellant hybrid motor</h4>
+              <p class="speaker-card__abstract" data-field="abstract">
+                Results from a test-bench program, covering instrumentation choices, measured
+                performance, and lessons learned about safety and repeatability.
+              </p>
+            </article>
+          </li>
+
+          <!-- Track 3: Space instrumentation and payloads -->
+          <li class="speaker-card" data-speaker-id="5" data-track="instrumentation" data-type="invited">
+            <article class="speaker-card__inner" aria-labelledby="speaker-5-name">
+              <header class="speaker-card__header">
+                <img class="speaker-card__photo"
+                     src="assets/img/team/placeholder-avatar.svg"
+                     data-photo-src="uploads/speakers/speaker-5.jpg"
+                     alt="Portrait of Dr. First Last, instrument scientist"
+                     width="96" height="96" loading="lazy">
+                <div class="speaker-card__identity">
+                  <h3 class="speaker-card__name" id="speaker-5-name" data-field="name">Dr. First Last</h3>
+                  <p class="speaker-card__role" data-field="role">Principal Instrument Scientist</p>
+                  <p class="speaker-card__institution" data-field="institution">Space Instrumentation Institute</p>
+                </div>
+              </header>
+              <ul class="speaker-card__badges" aria-label="Speaker categories">
+                <li class="badge badge--track" data-track-badge="instrumentation">Instrumentation</li>
+                <li class="badge badge--type">Invited speaker</li>
+              </ul>
+              <h4 class="speaker-card__talk" data-field="talk_title">Compact spectrometers for small platforms: from design to calibration</h4>
+              <p class="speaker-card__abstract" data-field="abstract">
+                How to keep measurement quality when mass, volume, and power are tightly limited,
+                with examples of ground and in-orbit calibration methods.
+              </p>
+            </article>
+          </li>
+
+          <li class="speaker-card" data-speaker-id="6" data-track="instrumentation" data-type="contributor">
+            <article class="speaker-card__inner" aria-labelledby="speaker-6-name">
+              <header class="speaker-card__header">
+                <img class="speaker-card__photo"
+                     src="assets/img/team/placeholder-avatar.svg"
+                     data-photo-src="uploads/speakers/speaker-6.jpg"
+                     alt="Portrait of Dr. First Last, electronics engineer"
+                     width="96" height="96" loading="lazy">
+                <div class="speaker-card__identity">
+                  <h3 class="speaker-card__name" id="speaker-6-name" data-field="name">Dr. First Last</h3>
+                  <p class="speaker-card__role" data-field="role">Senior Electronics Engineer</p>
+                  <p class="speaker-card__institution" data-field="institution">Radiation Effects Group</p>
+                </div>
+              </header>
+              <ul class="speaker-card__badges" aria-label="Speaker categories">
+                <li class="badge badge--track" data-track-badge="instrumentation">Instrumentation</li>
+                <li class="badge badge--type">Scientific contributor</li>
+              </ul>
+              <h4 class="speaker-card__talk" data-field="talk_title">Using commercial electronics in orbit: radiation test strategies</h4>
+              <p class="speaker-card__abstract" data-field="abstract">
+                A practical approach to screening and testing off-the-shelf components for
+                low Earth orbit missions, with measured fault rates and mitigation techniques.
+              </p>
+            </article>
+          </li>
+
+          <!-- Track 4: Astrophysics and experimental physics laboratories -->
+          <li class="speaker-card" data-speaker-id="7" data-track="physics" data-type="invited">
+            <article class="speaker-card__inner" aria-labelledby="speaker-7-name">
+              <header class="speaker-card__header">
+                <img class="speaker-card__photo"
+                     src="assets/img/team/placeholder-avatar.svg"
+                     data-photo-src="uploads/speakers/speaker-7.jpg"
+                     alt="Portrait of Dr. First Last, astrophysicist"
+                     width="96" height="96" loading="lazy">
+                <div class="speaker-card__identity">
+                  <h3 class="speaker-card__name" id="speaker-7-name" data-field="name">Dr. First Last</h3>
+                  <p class="speaker-card__role" data-field="role">Director of Research, Astrophysics</p>
+                  <p class="speaker-card__institution" data-field="institution">Institute of Astrophysics</p>
+                </div>
+              </header>
+              <ul class="speaker-card__badges" aria-label="Speaker categories">
+                <li class="badge badge--track" data-track-badge="physics">Astrophysics and physics</li>
+                <li class="badge badge--type">Invited speaker</li>
+              </ul>
+              <h4 class="speaker-card__talk" data-field="talk_title">What small space missions can add to observational cosmology</h4>
+              <p class="speaker-card__abstract" data-field="abstract">
+                A look at science cases suited to compact instruments and short mission cycles,
+                and how they complement large observatories.
+              </p>
+            </article>
+          </li>
+
+          <li class="speaker-card" data-speaker-id="8" data-track="physics" data-type="contributor">
+            <article class="speaker-card__inner" aria-labelledby="speaker-8-name">
+              <header class="speaker-card__header">
+                <img class="speaker-card__photo"
+                     src="assets/img/team/placeholder-avatar.svg"
+                     data-photo-src="uploads/speakers/speaker-8.jpg"
+                     alt="Portrait of Dr. First Last, experimental physicist"
+                     width="96" height="96" loading="lazy">
+                <div class="speaker-card__identity">
+                  <h3 class="speaker-card__name" id="speaker-8-name" data-field="name">Dr. First Last</h3>
+                  <p class="speaker-card__role" data-field="role">Experimental Physicist</p>
+                  <p class="speaker-card__institution" data-field="institution">Plasma and Cryogenics Laboratory</p>
+                </div>
+              </header>
+              <ul class="speaker-card__badges" aria-label="Speaker categories">
+                <li class="badge badge--track" data-track-badge="physics">Astrophysics and physics</li>
+                <li class="badge badge--type">Scientific contributor</li>
+              </ul>
+              <h4 class="speaker-card__talk" data-field="talk_title">Reproducing space conditions in the laboratory: plasma and cryogenic facilities</h4>
+              <p class="speaker-card__abstract" data-field="abstract">
+                Description of ground facilities used to test detectors and materials, and how
+                their results compare with measurements made in orbit.
+              </p>
+            </article>
+          </li>
+        </ul>
+
+        <!-- Template for dynamic injection by JS/jQuery (not rendered by the browser) -->
+        <template id="speaker-card-template">
+          <li class="speaker-card" data-speaker-id="" data-track="" data-type="">
+            <article class="speaker-card__inner">
+              <header class="speaker-card__header">
+                <!-- JS: set src, data-photo-src, and alt (e.g. "Portrait of [name], [role]") -->
+                <img class="speaker-card__photo" src="assets/img/team/placeholder-avatar.svg"
+                     alt="" width="96" height="96" loading="lazy">
+                <div class="speaker-card__identity">
+                  <h3 class="speaker-card__name" data-field="name"></h3>
+                  <p class="speaker-card__role" data-field="role"></p>
+                  <p class="speaker-card__institution" data-field="institution"></p>
+                </div>
+              </header>
+              <ul class="speaker-card__badges" aria-label="Speaker categories">
+                <li class="badge badge--track" data-track-badge=""></li>
+                <li class="badge badge--type"></li>
+              </ul>
+              <h4 class="speaker-card__talk" data-field="talk_title"></h4>
+              <p class="speaker-card__abstract" data-field="abstract"></p>
+            </article>
+          </li>
+        </template>
+
+        <!-- JS: remove the hidden attribute when no speaker matches the current filters -->
+        <p class="speakers__empty" id="speakers-empty" hidden>
+          No speakers match your filters. Try another track or clear the search field.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================== CALL TO ACTION ============================== -->
+    <section class="cta-banner" id="join" aria-labelledby="join-title">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__content">
+          <h2 class="cta-banner__title" id="join-title">Meet them in Constantine</h2>
+          <p class="cta-banner__text">
+            See when each talk takes place in the program, or register to attend
+            the sessions, workshops, and hardware demonstrations.
+          </p>
+        </div>
+        <div class="cta-banner__actions">
+          <a class="btn btn--primary btn--large" href="registration.html">Register for the conference</a>
+          <a class="btn btn--secondary btn--large" href="program.html">View the program</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container site-footer__grid">
+
+      <section class="site-footer__about" aria-labelledby="footer-about-title">
+        <h2 class="site-footer__title" id="footer-about-title">AstroTech 2027</h2>
+        <p>A conference on satellites, launch vehicles, space instrumentation, and experimental astrophysics.</p>
+      </section>
+
+      <nav class="site-footer__nav" aria-labelledby="footer-nav-title">
+        <h2 class="site-footer__title" id="footer-nav-title">Quick links</h2>
+        <ul class="site-footer__list">
+          <li><a href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li><a href="topics.html">Topics</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="site-footer__venue" aria-labelledby="footer-venue-title">
+        <h2 class="site-footer__title" id="footer-venue-title">Venue</h2>
+        <!-- PHP: address from the `conference` table -->
+        <address class="site-footer__address">
+          University Conference Center<br>
+          Constantine, Algeria<br>
+          <a href="venue.html">Directions and accommodation</a>
+        </address>
+        <p><time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time></p>
+      </section>
+
+      <nav class="site-footer__social" aria-labelledby="footer-social-title">
+        <h2 class="site-footer__title" id="footer-social-title">Follow us</h2>
+        <!-- Replace the hrefs with the conference's official accounts -->
+        <ul class="social-list">
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__legal container">
+      <p>&copy; <span id="footer-year">2027</span> AstroTech – University project. All rights reserved.</p>
+      <ul class="site-footer__legal-links">
+        <li><a href="legal-notice.html">Legal notice</a></li>
+        <li><a href="terms-of-use.html">Terms of use</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+      </ul>
+      <a class="site-footer__back-to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

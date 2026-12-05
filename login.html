@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organizer Login – AstroTech 2027</title>
+  <meta name="description" content="Sign in to the AstroTech 2027 organizer space to manage conference program sessions, speakers, registrations, and site content.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="home.js" defer></script>
+</head>
+<body id="top" class="page page--organizer-login">
+
+<div class="space-bg">
+  <div class="nebula nebula-one"></div>
+  <div class="nebula nebula-two"></div>
+
+  <div class="stars stars-small"></div>
+  <div class="stars stars-medium"></div>
+  <div class="stars stars-large"></div>
+
+  <div class="shooting-star"></div>
+</div>
+
+<div class="constellation constellation-one">
+  <svg viewBox="0 0 400 300">
+    <g class="constellation-lines">
+      <path d="M40 80 L110 35 L175 90 L245 45 L330 100"/>
+      <path d="M110 35 L130 170 L210 210 L245 45"/>
+      <path d="M130 170 L55 245 L210 210 L300 260"/>
+    </g>
+
+    <g class="constellation-stars">
+      <circle cx="40" cy="80" r="3"/>
+      <circle cx="110" cy="35" r="4"/>
+      <circle cx="175" cy="90" r="3"/>
+      <circle cx="245" cy="45" r="4"/>
+      <circle cx="330" cy="100" r="3"/>
+      <circle cx="130" cy="170" r="3"/>
+      <circle cx="210" cy="210" r="4"/>
+      <circle cx="55" cy="245" r="3"/>
+      <circle cx="300" cy="260" r="3"/>
+    </g>
+  </svg>
+</div>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- ============================== HEADER ============================== -->
+<header class="site-header" id="site-header">
+  <div class="site-header__inner container">
+
+    <a class="brand" href="index.html" aria-label="AstroTech 2027 – Back to home">
+      <img class="brand__logo" src="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" alt="" width="50" height="50">
+      <span class="brand__text">
+        <span class="brand__name">AstroTech</span>
+        <span class="brand__edition">Conference 2027</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button"
+            aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__label">Menu</span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-nav-state="closed">
+      <ul class="main-nav__list">
+        <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="context-objectives.html">Context &amp; Objectives</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="topics.html">Topics</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="speakers.html">Speakers</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="program.html">Program</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="venue.html">Venue</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Gallery</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="faq.html">FAQ</a></li>
+        <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact</a></li>
+        <li class="main-nav__item main-nav__item--cta">
+          <a class="btn btn--primary btn--small" href="registration.html">Registration</a>
+        </li>
+        <li class="main-nav__item main-nav__item--organizer">
+          <a class="btn btn--outline btn--small" href="login.html" aria-current="page">Organizer Space</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content" tabindex="-1">
+
+  <!-- ============================== PAGE HEADER ============================== -->
+  <section class="page-hero" aria-labelledby="login-title">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb__item" aria-current="page">Organizer login</li>
+        </ol>
+      </nav>
+
+      <p class="hero__theme">Staff &amp; Committee Access</p>
+      <h1 class="page-hero__title" id="login-title">Organizer space sign in</h1>
+      <p class="page-hero__subtitle">
+        Restricted access for AstroTech 2027 organizing committee members to edit schedules, speakers, and registrations.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================== LOGIN FORM ============================== -->
+  <section class="presentation" id="login-section" aria-labelledby="login-form-heading">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-title" id="login-form-heading">Staff credentials</h2>
+        <p class="section-intro">
+          Sign in with your assigned organizer email or username and password to open the management workspace.
+        </p>
+      </header>
+
+      <form class="reg-form auth-form presentation__block" id="organizer-login-form" action="dashboard.html" method="get" novalidate>
+
+        <div class="reg-form__grid">
+          <div class="form-field">
+            <label class="form-field__label" for="staff-login">Organizer email or username <span class="form-field__req" aria-hidden="true">*</span></label>
+            <input class="form-field__input" id="staff-login" name="login" type="text" required autocomplete="username" placeholder="organizer@astrotech2027.org">
+          </div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="staff-password">Password <span class="form-field__req" aria-hidden="true">*</span></label>
+            <input class="form-field__input" id="staff-password" name="password" type="password" required autocomplete="current-password" placeholder="Enter your password">
+          </div>
+        </div>
+
+        <div class="form-checks">
+          <label class="form-check">
+            <input type="checkbox" name="remember_device" value="1">
+            <span>Keep this session active on this device</span>
+          </label>
+        </div>
+
+        <div class="reg-form__actions">
+          <button class="btn btn--primary" type="submit">Sign in to workspace</button>
+          <a class="btn btn--outline" href="index.html">Return to public site</a>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="site-footer" id="site-footer">
+  <div class="container site-footer__grid">
+
+    <section class="site-footer__about" aria-labelledby="footer-about-title">
+      <h2 class="site-footer__title" id="footer-about-title">AstroTech 2027</h2>
+      <p>A conference on satellites, launch vehicles, space instrumentation, and experimental astrophysics.</p>
+    </section>
+
+    <nav class="site-footer__nav" aria-labelledby="footer-nav-title">
+      <h2 class="site-footer__title" id="footer-nav-title">Quick links</h2>
+      <ul class="site-footer__list">
+        <li><a href="context-objectives.html">Context &amp; Objectives</a></li>
+        <li><a href="topics.html">Topics</a></li>
+        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="site-footer__venue" aria-labelledby="footer-venue-title">
+      <h2 class="site-footer__title" id="footer-venue-title">Venue</h2>
+      <address class="site-footer__address">
+        University Conference Center<br>
+        Constantine, Algeria<br>
+        <a href="venue.html">Directions and accommodation</a>
+      </address>
+      <p><time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time></p>
+    </section>
+
+    <nav class="site-footer__social" aria-labelledby="footer-social-title">
+      <h2 class="site-footer__title" id="footer-social-title">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="site-footer__legal container">
+    <p>&copy; <span id="footer-year">2027</span> AstroTech – University project. All rights reserved.</p>
+    <ul class="site-footer__legal-links">
+      <li><a href="legal-notice.html">Legal notice</a></li>
+      <li><a href="terms-of-use.html">Terms of use</a></li>
+      <li><a href="privacy-policy.html">Privacy policy</a></li>
+    </ul>
+    <a class="site-footer__back-to-top" href="#top">Back to top</a>
+  </div>
+</footer>
+
+</body>
+</html>

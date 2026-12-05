@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery – AstroTech 2027</title>
+  <meta name="description" content="Photo gallery for AstroTech 2027: workshops, instrumentation and laboratory setups, and conference moments.">
+  <meta name="theme-color" content="#100D27">
+  <link rel="icon" href="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style-additional-pages.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="home.js"></script>
+<body id="top" class="page page--gallery">
+
+  <!-- Animated space background (styles live in style.css) -->
+  <div class="space-bg" aria-hidden="true">
+    <div class="constellation constellation-one">
+      <svg viewBox="0 0 400 260" focusable="false">
+        <polyline class="constellation-lines" points="30,200 110,140 190,170 260,90 340,60"/>
+        <polyline class="constellation-lines" points="190,170 230,230 300,200"/>
+        <g class="constellation-stars">
+          <circle cx="30" cy="200" r="3"/>
+          <circle cx="110" cy="140" r="4"/>
+          <circle cx="190" cy="170" r="3"/>
+          <circle cx="260" cy="90" r="4"/>
+          <circle cx="340" cy="60" r="3"/>
+          <circle cx="230" cy="230" r="3"/>
+          <circle cx="300" cy="200" r="4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+
+      <a class="brand" href="index.html" aria-label="AstroTech 2027 – Back to home">
+        <!-- Decorative logo: the brand name is already provided as text next to it -->
+        <img class="brand__logo" src="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" alt="" width="40" height="40">
+        <span class="brand__text">
+          <span class="brand__name">AstroTech</span>
+          <span class="brand__edition">Conference 2027</span>
+        </span>
+      </a>
+
+      <!-- main.js toggles aria-expanded on this button and the "is-open" class on #main-nav -->
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-nav-state="closed">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="topics.html">Topics</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="speakers.html">Speakers</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="program.html">Program</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="venue.html">Venue</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="gallery.html" aria-current="page">Gallery</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="faq.html">FAQ</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact</a></li>
+          <li class="main-nav__item main-nav__item--cta">
+            <a class="btn btn--primary btn--small" href="registration.html">Registration</a>
+          </li>
+          <li class="main-nav__item main-nav__item--organizer">
+            <a class="btn btn--outline btn--small" href="login.html">Organizer Space</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ============================== PAGE INTRO ============================== -->
+    <section class="page-hero" id="overview" aria-labelledby="page-title">
+      <div class="container">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb__item" aria-current="page">Gallery</li>
+          </ol>
+        </nav>
+
+        <p class="page-hero__theme">International Conference on Space Systems and Experimental Astrophysics</p>
+        <h1 class="page-hero__title" id="page-title">Gallery</h1>
+        <p class="page-hero__lead">
+          A look at workshops, instrumentation and laboratory setups, and moments from the conference community. Images below are placeholders until official photos are available.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ============================== FILTERS ============================== -->
+    <section class="speaker-filters" id="gallery-filters" aria-labelledby="gallery-filters-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="gallery-filters-title">Filter gallery</h2>
+
+        <!--
+          JS/PHP hooks:
+          - Category buttons use data-gallery-filter (all | workshops | labs | moments)
+          - Each item in #gallery-list carries data-category
+        -->
+        <div class="filter-bar" id="gallery-filter-bar">
+          <div class="filter-bar__group" role="group" aria-labelledby="gallery-category-label">
+            <span class="filter-bar__label" id="gallery-category-label">Category</span>
+            <div class="filter-bar__chips">
+              <button class="chip is-active" type="button" data-gallery-filter="all" aria-pressed="true">All</button>
+              <button class="chip" type="button" data-gallery-filter="workshops" aria-pressed="false">Workshops</button>
+              <button class="chip" type="button" data-gallery-filter="labs" aria-pressed="false">Instrumentation and labs</button>
+              <button class="chip" type="button" data-gallery-filter="moments" aria-pressed="false">Conference moments</button>
+            </div>
+          </div>
+          <p class="filter-bar__count" id="gallery-count" role="status" aria-live="polite">6 photos shown</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== GALLERY GRID ============================== -->
+    <section class="content-section" id="photos" aria-labelledby="photos-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="photos-title">Photos</h2>
+          <p class="section-intro">Select a photo to open a larger preview.</p>
+        </header>
+
+        <!--
+          PHP: loop over a `gallery_item` table (id, title, caption, category, thumb_path, full_path, alt_text).
+          Lightbox hooks: each link has data-lightbox, href = full-size image, data-caption = caption.
+          The thumbnail src is a placeholder; replace it with your own image.
+        -->
+        <ul class="gallery-grid" id="gallery-list" data-source="gallery">
+
+          <li class="gallery-item" data-item-id="1" data-category="workshops">
+            <figure class="gallery-item__figure">
+              <a class="gallery-item__link" href="uploads/gallery/workshop-1-large.jpg" data-lightbox
+                 data-caption="Students assembling a CubeSat frame during a hands-on workshop.">
+                <img class="gallery-item__image" src="assets/img/gallery/placeholder.svg"
+                     alt="Students assembling a small satellite frame at a workshop table"
+                     width="600" height="400" loading="lazy">
+                <span class="visually-hidden">Open larger preview</span>
+              </a>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__title">CubeSat assembly workshop</span>
+                <span class="gallery-item__meta">Workshops</span>
+              </figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item" data-item-id="2" data-category="workshops">
+            <figure class="gallery-item__figure">
+              <a class="gallery-item__link" href="uploads/gallery/workshop-2-large.jpg" data-lightbox
+                 data-caption="Participants testing onboard electronics with a ground-station setup.">
+                <img class="gallery-item__image" src="assets/img/gallery/placeholder.svg"
+                     alt="Participants testing electronics boards connected to a ground-station laptop"
+                     width="600" height="400" loading="lazy">
+                <span class="visually-hidden">Open larger preview</span>
+              </a>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__title">Electronics and ground station</span>
+                <span class="gallery-item__meta">Workshops</span>
+              </figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item" data-item-id="3" data-category="labs">
+            <figure class="gallery-item__figure">
+              <a class="gallery-item__link" href="uploads/gallery/lab-1-large.jpg" data-lightbox
+                 data-caption="A thermal-vacuum chamber used to qualify small payloads.">
+                <img class="gallery-item__image" src="assets/img/gallery/placeholder.svg"
+                     alt="A thermal-vacuum test chamber in a laboratory"
+                     width="600" height="400" loading="lazy">
+                <span class="visually-hidden">Open larger preview</span>
+              </a>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__title">Thermal-vacuum chamber</span>
+                <span class="gallery-item__meta">Instrumentation and labs</span>
+              </figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item" data-item-id="4" data-category="labs">
+            <figure class="gallery-item__figure">
+              <a class="gallery-item__link" href="uploads/gallery/lab-2-large.jpg" data-lightbox
+                 data-caption="A compact spectrometer prototype on an optical bench.">
+                <img class="gallery-item__image" src="assets/img/gallery/placeholder.svg"
+                     alt="A compact spectrometer prototype mounted on an optical bench"
+                     width="600" height="400" loading="lazy">
+                <span class="visually-hidden">Open larger preview</span>
+              </a>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__title">Spectrometer prototype</span>
+                <span class="gallery-item__meta">Instrumentation and labs</span>
+              </figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item" data-item-id="5" data-category="moments">
+            <figure class="gallery-item__figure">
+              <a class="gallery-item__link" href="uploads/gallery/moment-1-large.jpg" data-lightbox
+                 data-caption="An invited talk in the main auditorium.">
+                <img class="gallery-item__image" src="assets/img/gallery/placeholder.svg"
+                     alt="A speaker presenting to an audience in a lecture hall"
+                     width="600" height="400" loading="lazy">
+                <span class="visually-hidden">Open larger preview</span>
+              </a>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__title">Invited talk</span>
+                <span class="gallery-item__meta">Conference moments</span>
+              </figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item" data-item-id="6" data-category="moments">
+            <figure class="gallery-item__figure">
+              <a class="gallery-item__link" href="uploads/gallery/moment-2-large.jpg" data-lightbox
+                 data-caption="Researchers and students discussing posters during a break.">
+                <img class="gallery-item__image" src="assets/img/gallery/placeholder.svg"
+                     alt="Participants discussing posters in an exhibition hall"
+                     width="600" height="400" loading="lazy">
+                <span class="visually-hidden">Open larger preview</span>
+              </a>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__title">Poster session</span>
+                <span class="gallery-item__meta">Conference moments</span>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+
+        <!-- JS: remove the hidden attribute if no photo matches the selected category -->
+        <p class="speakers__empty" id="gallery-empty" hidden>No photos in this category yet.</p>
+      </div>
+    </section>
+
+    <!--
+      Lightbox: a native dialog. main.js fills the image and caption from the clicked link
+      and opens it with showModal(), which also handles focus trapping and the Escape key.
+    -->
+    <dialog class="lightbox" id="lightbox" aria-label="Photo preview">
+      <div class="lightbox__inner">
+        <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Close preview">Close</button>
+        <figure class="lightbox__figure">
+          <img class="lightbox__image" id="lightbox-image" src="" alt="">
+          <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+        </figure>
+        <div class="lightbox__nav">
+          <button class="btn btn--outline btn--small" id="lightbox-prev" type="button">Previous photo</button>
+          <button class="btn btn--outline btn--small" id="lightbox-next" type="button">Next photo</button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- ============================== CALL TO ACTION ============================== -->
+    <section class="cta-banner" id="join" aria-labelledby="join-title">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__content">
+          <h2 class="cta-banner__title" id="join-title">Be part of the next photo</h2>
+          <p class="cta-banner__text">Join the workshops, labs, and sessions of AstroTech 2027.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a class="btn btn--primary btn--large" href="registration.html">Register for the conference</a>
+          <a class="btn btn--secondary btn--large" href="program.html">View the program</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container site-footer__grid">
+
+      <section class="site-footer__about" aria-labelledby="footer-about-title">
+        <h2 class="site-footer__title" id="footer-about-title">AstroTech 2027</h2>
+        <p>A conference on satellites, launch vehicles, space instrumentation, and experimental astrophysics.</p>
+      </section>
+
+      <nav class="site-footer__nav" aria-labelledby="footer-nav-title">
+        <h2 class="site-footer__title" id="footer-nav-title">Quick links</h2>
+        <ul class="site-footer__list">
+          <li><a href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li><a href="topics.html">Topics</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="site-footer__venue" aria-labelledby="footer-venue-title">
+        <h2 class="site-footer__title" id="footer-venue-title">Venue</h2>
+        <!-- PHP: address from the `conference` table -->
+        <address class="site-footer__address">
+          University Conference Center<br>
+          Constantine, Algeria<br>
+          <a href="venue.html">Directions and accommodation</a>
+        </address>
+        <p><time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time></p>
+      </section>
+
+      <nav class="site-footer__social" aria-labelledby="footer-social-title">
+        <h2 class="site-footer__title" id="footer-social-title">Follow us</h2>
+        <!-- Replace the hrefs with the conference's official accounts -->
+        <ul class="social-list">
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__legal container">
+      <p>&copy; <span id="footer-year">2027</span> AstroTech – University project. All rights reserved.</p>
+      <ul class="site-footer__legal-links">
+        <li><a href="legal-notice.html">Legal notice</a></li>
+        <li><a href="terms-of-use.html">Terms of use</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+      </ul>
+      <a class="site-footer__back-to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

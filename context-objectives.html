@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Context and Objectives – AstroTech 2027</title>
+  <meta name="description" content="Why AstroTech 2027 exists: the shift in access to space, the scientific and educational objectives of the conference, and who it is for. July 20–23, 2027, Constantine, Algeria.">
+  <meta name="theme-color" content="#100D27">
+ <link rel="icon" href="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="home.js"></script>
+</head>
+<body id="top" class="page page--context">
+
+  <!-- Animated space background (styles live in style.css) -->
+  <div class="space-bg" aria-hidden="true">
+    <div class="constellation constellation-one">
+      <svg viewBox="0 0 400 260" focusable="false">
+        <polyline class="constellation-lines" points="30,200 110,140 190,170 260,90 340,60"/>
+        <polyline class="constellation-lines" points="190,170 230,230 300,200"/>
+        <g class="constellation-stars">
+          <circle cx="30" cy="200" r="3"/>
+          <circle cx="110" cy="140" r="4"/>
+          <circle cx="190" cy="170" r="3"/>
+          <circle cx="260" cy="90" r="4"/>
+          <circle cx="340" cy="60" r="3"/>
+          <circle cx="230" cy="230" r="3"/>
+          <circle cx="300" cy="200" r="4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+
+      <a class="brand" href="index.html" aria-label="AstroTech 2027 – Back to home">
+        <!-- Decorative logo: the brand name is already provided as text next to it -->
+        <img class="brand__logo" src="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" alt="" width="40" height="40">
+        <span class="brand__text">
+          <span class="brand__name">AstroTech</span>
+          <span class="brand__edition">Conference 2027</span>
+        </span>
+      </a>
+
+      <!-- main.js toggles aria-expanded on this button and the "is-open" class on #main-nav -->
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-nav-state="closed">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="context-objectives.html" aria-current="page">Context &amp; Objectives</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="topics.html">Topics</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="speakers.html">Speakers</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="program.html">Program</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="venue.html">Venue</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Gallery</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="faq.html">FAQ</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact</a></li>
+          <li class="main-nav__item main-nav__item--cta">
+            <a class="btn btn--primary btn--small" href="registration.html">Registration</a>
+          </li>
+          <li class="main-nav__item main-nav__item--organizer">
+            <a class="btn btn--outline btn--small" href="login.html">Organizer Space</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ============================== PAGE INTRO ============================== -->
+    <section class="page-hero" id="overview" aria-labelledby="page-title">
+      <div class="container">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb__item" aria-current="page">Context &amp; Objectives</li>
+          </ol>
+        </nav>
+
+        <p class="page-hero__theme">International Conference on Space Systems and Experimental Astrophysics</p>
+
+        <h1 class="page-hero__title" id="page-title">Context and objectives</h1>
+
+        <p class="page-hero__lead">
+          Space is now within reach of universities, laboratories, and small companies.
+          AstroTech 2027 exists to connect the teams that build spacecraft with the teams that
+          measure, test, and understand what happens beyond the atmosphere.
+        </p>
+
+        <!-- PHP: values can come from the `conference` table (start_date, end_date, venue) -->
+        <ul class="page-hero__facts" aria-label="Key conference information">
+          <li class="page-hero__fact">
+            <span class="page-hero__fact-label">Dates</span>
+            <time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time>
+          </li>
+          <li class="page-hero__fact">
+            <span class="page-hero__fact-label">Venue</span>
+            University Conference Center, Constantine, Algeria
+          </li>
+        </ul>
+
+        <!-- In-page navigation: smooth scrolling is handled by main.js -->
+        <nav class="toc" aria-label="On this page">
+          <ul class="toc__list">
+            <li><a class="toc__link" href="#context">Context</a></li>
+            <li><a class="toc__link" href="#objectives">Objectives</a></li>
+            <li><a class="toc__link" href="#audience">Target audience</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============================== HISTORICAL AND TECHNICAL CONTEXT ============================== -->
+    <section class="content-section" id="context" aria-labelledby="context-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="context-title">Historical and technical context</h2>
+          <p class="section-intro">
+            For decades, reaching orbit was the work of national agencies and very large programs.
+            Four technical shifts have changed who can take part.
+          </p>
+        </header>
+
+        <!-- Ordered list: these shifts build on each other -->
+        <ol class="timeline" id="context-timeline">
+          <li class="timeline__item">
+            <h3 class="timeline__title">From agency-only access to open participation</h3>
+            <p>
+              Space systems used to be designed, funded, and operated almost exclusively by space agencies
+              and a few large manufacturers. Development cycles lasted many years, and a single mission
+              could cost hundreds of millions. Universities mostly contributed through instruments
+              flown on agency missions.
+            </p>
+          </li>
+          <li class="timeline__item">
+            <h3 class="timeline__title">Nanosatellites and microsatellites</h3>
+            <p>
+              Standardized small platforms, such as the CubeSat format built from 10&nbsp;cm units,
+              and commercial off-the-shelf components now allow small teams to design, build, and operate
+              their own satellites. Missions are shorter, cheaper, and easier to repeat, which makes them
+              ideal for technology demonstration, Earth observation, and education.
+            </p>
+          </li>
+          <li class="timeline__item">
+            <h3 class="timeline__title">Light and reusable launchers</h3>
+            <p>
+              Dedicated light launchers and the recovery and reuse of rocket stages are lowering the cost
+              and waiting time of getting to orbit. Rideshare opportunities and more frequent flights give
+              small payloads access that was previously hard to obtain. This raises new questions in
+              propulsion, structures, and flight safety.
+            </p>
+          </li>
+          <li class="timeline__item">
+            <h3 class="timeline__title">Instrument miniaturization</h3>
+            <p>
+              Progress in detectors, optics, electronics, and onboard processing allows scientific
+              instruments to shrink in mass, volume, and power consumption without giving up
+              measurement quality. Compact spectrometers, cameras, particle detectors, and sensors can
+              now fly on small platforms.
+            </p>
+          </li>
+        </ol>
+
+        <h3 class="subsection-title" id="lab-demands-title">New demands on experimental physics and astrophysics laboratories</h3>
+        <p class="subsection-intro">
+          Faster and more accessible missions put pressure on the laboratories that prepare and interpret them.
+        </p>
+
+        <ul class="info-grid" id="lab-demands" aria-labelledby="lab-demands-title">
+          <li class="info-card">
+            <h4 class="info-card__title">Space-environment testing</h4>
+            <p class="info-card__text">Thermal-vacuum, vibration, shock, and radiation campaigns must be adapted to small, fast-moving projects.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Detector calibration</h4>
+            <p class="info-card__text">Compact instruments need precise, traceable calibration before flight and methods to verify it in orbit.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Faster design iteration</h4>
+            <p class="info-card__text">Short mission cycles call for rapid prototyping, flexible test benches, and close contact between designers and physicists.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Data quality and reproducibility</h4>
+            <p class="info-card__text">Flight data must be comparable with laboratory results, which requires shared methods and open documentation.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== OBJECTIVES ============================== -->
+    <section class="content-section content-section--alt" id="objectives" aria-labelledby="objectives-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="objectives-title">Scientific and educational objectives</h2>
+          <p class="section-intro">
+            AstroTech 2027 is organized around five goals, combining scientific exchange with training.
+          </p>
+        </header>
+
+        <!-- PHP: can be populated from an `objective` table (id, title, description) -->
+        <ul class="info-grid info-grid--wide" id="objectives-list" data-source="objectives">
+          <li class="info-card" data-objective-id="1">
+            <h3 class="info-card__title">Share recent advances</h3>
+            <p class="info-card__text">
+              Present new results in satellite design, propulsion, and payloads, from concept studies
+              to flight experience and lessons learned.
+            </p>
+          </li>
+          <li class="info-card" data-objective-id="2">
+            <h3 class="info-card__title">Compare laboratory and flight conditions</h3>
+            <p class="info-card__text">
+              Put laboratory experiments next to the constraints of spaceflight: mass, power, radiation,
+              temperature, vibration, and the limits of ground testing.
+            </p>
+          </li>
+          <li class="info-card" data-objective-id="3">
+            <h3 class="info-card__title">Train students</h3>
+            <p class="info-card__text">
+              Offer invited talks, hands-on workshops, and hardware demonstrations that show how
+              space systems are built, integrated, and tested.
+            </p>
+          </li>
+          <li class="info-card" data-objective-id="4">
+            <h3 class="info-card__title">Connect university, research, and industry</h3>
+            <p class="info-card__text">
+              Create lasting collaborations between universities, research centers, start-ups, and
+              equipment suppliers through shared sessions and open networking time.
+            </p>
+          </li>
+          <li class="info-card" data-objective-id="5">
+            <h3 class="info-card__title">Support student space projects</h3>
+            <p class="info-card__text">
+              Encourage student CubeSats, sounding-balloon flights, and sounding-rocket missions with
+              feedback from experienced teams.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== TARGET AUDIENCE ============================== -->
+    <section class="content-section" id="audience" aria-labelledby="audience-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="audience-title">Target audience</h2>
+          <p class="section-intro">
+            The program is designed for people at different stages of the space and physics community.
+          </p>
+        </header>
+
+        <ul class="info-grid" id="audience-list" data-source="audience">
+          <li class="info-card info-card--audience" data-audience-id="1">
+            <h3 class="info-card__title">Master and PhD students</h3>
+            <p class="info-card__text">
+              Students in aerospace engineering, physics, electronics, and embedded computing.
+            </p>
+            <p class="info-card__benefit"><strong>What you gain:</strong> workshops, hardware demos, and direct contact with mentors.</p>
+          </li>
+          <li class="info-card info-card--audience" data-audience-id="2">
+            <h3 class="info-card__title">Researchers</h3>
+            <p class="info-card__text">
+              Scientists working in astrophysics, experimental physics, and engineering sciences.
+            </p>
+            <p class="info-card__benefit"><strong>What you gain:</strong> a place to present results and find flight opportunities.</p>
+          </li>
+          <li class="info-card info-card--audience" data-audience-id="3">
+            <h3 class="info-card__title">Academics</h3>
+            <p class="info-card__text">
+              Professors, lecturers, and program directors who teach or supervise space-related work.
+            </p>
+            <p class="info-card__benefit"><strong>What you gain:</strong> teaching ideas, project examples, and new partnerships.</p>
+          </li>
+          <li class="info-card info-card--audience" data-audience-id="4">
+            <h3 class="info-card__title">Industry professionals and start-ups</h3>
+            <p class="info-card__text">
+              Engineers, entrepreneurs, and suppliers of space hardware, components, and services.
+            </p>
+            <p class="info-card__benefit"><strong>What you gain:</strong> access to talent, test expertise, and research partners.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== CALL TO ACTION ============================== -->
+    <section class="cta-banner" id="join" aria-labelledby="join-title">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__content">
+          <h2 class="cta-banner__title" id="join-title">Join us in Constantine</h2>
+          <p class="cta-banner__text">
+            Register for AstroTech 2027, or read the program to see how the four days are organized.
+          </p>
+        </div>
+        <div class="cta-banner__actions">
+          <a class="btn btn--primary btn--large" href="registration.html">Register for the conference</a>
+          <a class="btn btn--secondary btn--large" href="program.html">View the program</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container site-footer__grid">
+
+      <section class="site-footer__about" aria-labelledby="footer-about-title">
+        <h2 class="site-footer__title" id="footer-about-title">AstroTech 2027</h2>
+        <p>A conference on satellites, launch vehicles, space instrumentation, and experimental astrophysics.</p>
+      </section>
+
+      <nav class="site-footer__nav" aria-labelledby="footer-nav-title">
+        <h2 class="site-footer__title" id="footer-nav-title">Quick links</h2>
+        <ul class="site-footer__list">
+          <li><a href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li><a href="topics.html">Topics</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="site-footer__venue" aria-labelledby="footer-venue-title">
+        <h2 class="site-footer__title" id="footer-venue-title">Venue</h2>
+        <!-- PHP: address from the `conference` table -->
+        <address class="site-footer__address">
+          University Conference Center<br>
+          Constantine, Algeria<br>
+          <a href="venue.html">Directions and accommodation</a>
+        </address>
+        <p><time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time></p>
+      </section>
+
+      <nav class="site-footer__social" aria-labelledby="footer-social-title">
+        <h2 class="site-footer__title" id="footer-social-title">Follow us</h2>
+        <!-- Replace the hrefs with the conference's official accounts -->
+        <ul class="social-list">
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__legal container">
+      <p>&copy; <span id="footer-year">2027</span> AstroTech – University project. All rights reserved.</p>
+      <ul class="site-footer__legal-links">
+        <li><a href="legal-notice.html">Legal notice</a></li>
+        <li><a href="terms-of-use.html">Terms of use</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+      </ul>
+      <a class="site-footer__back-to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

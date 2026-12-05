@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ – AstroTech 2027</title>
+  <meta name="description" content="Frequently asked questions about AstroTech 2027: registration, student participation, abstracts and presentations, workshops, and venue access.">
+  <meta name="theme-color" content="#100D27">
+   <link rel="icon" href="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="home.js"></script>
+</head>
+<body id="top" class="page page--faq">
+
+  <!-- Animated space background (styles live in style.css) -->
+  <div class="space-bg" aria-hidden="true">
+    <div class="constellation constellation-one">
+      <svg viewBox="0 0 400 260" focusable="false">
+        <polyline class="constellation-lines" points="30,200 110,140 190,170 260,90 340,60"/>
+        <polyline class="constellation-lines" points="190,170 230,230 300,200"/>
+        <g class="constellation-stars">
+          <circle cx="30" cy="200" r="3"/>
+          <circle cx="110" cy="140" r="4"/>
+          <circle cx="190" cy="170" r="3"/>
+          <circle cx="260" cy="90" r="4"/>
+          <circle cx="340" cy="60" r="3"/>
+          <circle cx="230" cy="230" r="3"/>
+          <circle cx="300" cy="200" r="4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+
+      <a class="brand" href="index.html" aria-label="AstroTech 2027 – Back to home">
+        <!-- Decorative logo: the brand name is already provided as text next to it -->
+        <img class="brand__logo" src="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" alt="" width="40" height="40">
+        <span class="brand__text">
+          <span class="brand__name">AstroTech</span>
+          <span class="brand__edition">Conference 2027</span>
+        </span>
+      </a>
+
+      <!-- main.js toggles aria-expanded on this button and the "is-open" class on #main-nav -->
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-nav-state="closed">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="topics.html">Topics</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="speakers.html">Speakers</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="program.html">Program</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="venue.html">Venue</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Gallery</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="faq.html" aria-current="page">FAQ</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact</a></li>
+          <li class="main-nav__item main-nav__item--cta">
+            <a class="btn btn--primary btn--small" href="registration.html">Registration</a>
+          </li>
+          <li class="main-nav__item main-nav__item--organizer">
+            <a class="btn btn--outline btn--small" href="login.html">Organizer Space</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ============================== PAGE INTRO ============================== -->
+    <section class="page-hero" id="overview" aria-labelledby="page-title">
+      <div class="container">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb__item" aria-current="page">FAQ</li>
+          </ol>
+        </nav>
+
+        <p class="page-hero__theme">International Conference on Space Systems and Experimental Astrophysics</p>
+        <h1 class="page-hero__title" id="page-title">Frequently asked questions</h1>
+        <p class="page-hero__lead">
+          Quick answers about registering, taking part as a student, submitting work, joining workshops, and reaching the venue. If your question is not here, write to us.
+        </p>
+
+        <!-- In-page navigation: smooth scrolling is handled by main.js -->
+        <nav class="toc" aria-label="On this page">
+          <ul class="toc__list">
+            <li><a class="toc__link" href="#faq-registration">Registration</a></li>
+            <li><a class="toc__link" href="#faq-students">Students</a></li>
+            <li><a class="toc__link" href="#faq-abstracts">Abstracts and presentations</a></li>
+            <li><a class="toc__link" href="#faq-workshops">Workshops</a></li>
+            <li><a class="toc__link" href="#faq-venue">Venue access</a></li>
+          </ul>
+        </nav>
+
+      </div>
+    </section>
+
+    <!--
+      Accordions use native details/summary elements, so they work without JavaScript
+      and are keyboard accessible. Add the same name attribute to details in one group if
+      you want only one answer open at a time.
+      PHP: each group can be generated from a `faq` table (id, category, question, answer, sort_order).
+    -->
+
+    <!-- ============================== REGISTRATION ============================== -->
+    <section class="content-section" id="faq-registration" aria-labelledby="faq-registration-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="faq-registration-title">Registration</h2>
+        </header>
+        <div class="faq-group" data-category="registration">
+          <details class="faq-item">
+            <summary class="faq-item__question">How do I register?</summary>
+            <div class="faq-item__answer">
+              <p>Fill in the form on the <a href="registration.html">registration page</a>. You will receive a confirmation by email.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">What does the registration fee include?</summary>
+            <div class="faq-item__answer">
+              <p>Fees and what they cover will be published on the registration page. Please check it before you register.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">Can I change or cancel my registration?</summary>
+            <div class="faq-item__answer">
+              <p>Contact the organizing committee through the <a href="contact.html">contact page</a> and include the email you used to register.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">Can I get an invitation letter for a visa?</summary>
+            <div class="faq-item__answer">
+              <p>Yes. After you register, write to us with your full name and passport details as they appear on your travel document.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== STUDENT PARTICIPATION ============================== -->
+    <section class="content-section content-section--alt" id="faq-students" aria-labelledby="faq-students-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="faq-students-title">Student participation</h2>
+        </header>
+        <div class="faq-group" data-category="students">
+          <details class="faq-item">
+            <summary class="faq-item__question">Can Master and PhD students attend?</summary>
+            <div class="faq-item__answer">
+              <p>Yes. The conference is designed for them, with talks, workshops, and hardware demonstrations.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">Is there a student rate or support?</summary>
+            <div class="faq-item__answer">
+              <p>Student conditions will be listed on the registration page. Bring proof of student status when you check in.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">Can our student team present a CubeSat or rocket project?</summary>
+            <div class="faq-item__answer">
+              <p>Yes. Submit a short abstract or poster proposal and select the track closest to your project.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== ABSTRACTS AND PRESENTATIONS ============================== -->
+    <section class="content-section" id="faq-abstracts" aria-labelledby="faq-abstracts-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="faq-abstracts-title">Abstracts and presentations</h2>
+        </header>
+        <div class="faq-group" data-category="abstracts">
+          <details class="faq-item">
+            <summary class="faq-item__question">How do I submit an abstract?</summary>
+            <div class="faq-item__answer">
+              <p>Submission instructions and deadlines will be published on this website. Choose one of the four tracks listed on the <a href="topics.html">topics page</a>.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">What presentation formats are available?</summary>
+            <div class="faq-item__answer">
+              <p>Oral talks and poster presentations. The committee may suggest a different format after review.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">When will I know if my abstract is accepted?</summary>
+            <div class="faq-item__answer">
+              <p>Notification dates will be announced with the submission deadlines. Accepted authors are notified by email.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">What are the slide and poster requirements?</summary>
+            <div class="faq-item__answer">
+              <p>Guidelines for slide length, poster size, and file formats will be sent to accepted authors.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== WORKSHOPS ============================== -->
+    <section class="content-section content-section--alt" id="faq-workshops" aria-labelledby="faq-workshops-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="faq-workshops-title">Workshops</h2>
+        </header>
+        <div class="faq-group" data-category="workshops">
+          <details class="faq-item">
+            <summary class="faq-item__question">What kind of workshops will there be?</summary>
+            <div class="faq-item__answer">
+              <p>Hands-on sessions on topics such as small satellite subsystems, instrument calibration, and test methods. See the <a href="program.html">program</a> for the final list.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">Do I need to book a workshop in advance?</summary>
+            <div class="faq-item__answer">
+              <p>Places may be limited. Booking details will appear on the registration page.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">Do I need to bring my own equipment?</summary>
+            <div class="faq-item__answer">
+              <p>Instructions for each workshop will list any laptop, software, or tools you should bring.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== VENUE ACCESS ============================== -->
+    <section class="content-section" id="faq-venue" aria-labelledby="faq-venue-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="faq-venue-title">Venue access</h2>
+        </header>
+        <div class="faq-group" data-category="venue">
+          <details class="faq-item">
+            <summary class="faq-item__question">Where does the conference take place?</summary>
+            <div class="faq-item__answer">
+              <p>At the University Conference Center in Constantine, Algeria. See the <a href="venue.html">venue page</a> for directions and travel notes.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">Is the venue accessible for people with reduced mobility?</summary>
+            <div class="faq-item__answer">
+              <p>Tell us your needs when you register and we will prepare support in advance.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">What should I bring on the first day?</summary>
+            <div class="faq-item__answer">
+              <p>Your registration confirmation and a photo ID. The registration desk opens on the morning of July 20.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CALL TO ACTION ============================== -->
+    <section class="cta-banner" id="join" aria-labelledby="join-title">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__content">
+          <h2 class="cta-banner__title" id="join-title">Still have a question?</h2>
+          <p class="cta-banner__text">Write to the organizing team, or register now to secure your place.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a class="btn btn--primary btn--large" href="contact.html">Contact the organizers</a>
+          <a class="btn btn--secondary btn--large" href="registration.html">Register for the conference</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container site-footer__grid">
+
+      <section class="site-footer__about" aria-labelledby="footer-about-title">
+        <h2 class="site-footer__title" id="footer-about-title">AstroTech 2027</h2>
+        <p>A conference on satellites, launch vehicles, space instrumentation, and experimental astrophysics.</p>
+      </section>
+
+      <nav class="site-footer__nav" aria-labelledby="footer-nav-title">
+        <h2 class="site-footer__title" id="footer-nav-title">Quick links</h2>
+        <ul class="site-footer__list">
+          <li><a href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li><a href="topics.html">Topics</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="site-footer__venue" aria-labelledby="footer-venue-title">
+        <h2 class="site-footer__title" id="footer-venue-title">Venue</h2>
+        <!-- PHP: address from the `conference` table -->
+        <address class="site-footer__address">
+          University Conference Center<br>
+          Constantine, Algeria<br>
+          <a href="venue.html">Directions and accommodation</a>
+        </address>
+        <p><time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time></p>
+      </section>
+
+      <nav class="site-footer__social" aria-labelledby="footer-social-title">
+        <h2 class="site-footer__title" id="footer-social-title">Follow us</h2>
+        <!-- Replace the hrefs with the conference's official accounts -->
+        <ul class="social-list">
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__legal container">
+      <p>&copy; <span id="footer-year">2027</span> AstroTech – University project. All rights reserved.</p>
+      <ul class="site-footer__legal-links">
+        <li><a href="legal-notice.html">Legal notice</a></li>
+        <li><a href="terms-of-use.html">Terms of use</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+      </ul>
+      <a class="site-footer__back-to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

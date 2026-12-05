@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Topics and Tracks – AstroTech 2027</title>
+  <meta name="description" content="The four AstroTech 2027 tracks: small satellites and orbital systems, launch vehicles and propulsion, space instrumentation and payloads, and astrophysics and experimental physics laboratories.">
+  <meta name="theme-color" content="#100D27">
+ <link rel="icon" href="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="home.js"></script>
+</head>
+<body id="top" class="page page--topics">
+
+  <!-- Animated space background (styles live in style.css) -->
+  <div class="space-bg" aria-hidden="true">
+    <div class="constellation constellation-one">
+      <svg viewBox="0 0 400 260" focusable="false">
+        <polyline class="constellation-lines" points="30,200 110,140 190,170 260,90 340,60"/>
+        <polyline class="constellation-lines" points="190,170 230,230 300,200"/>
+        <g class="constellation-stars">
+          <circle cx="30" cy="200" r="3"/>
+          <circle cx="110" cy="140" r="4"/>
+          <circle cx="190" cy="170" r="3"/>
+          <circle cx="260" cy="90" r="4"/>
+          <circle cx="340" cy="60" r="3"/>
+          <circle cx="230" cy="230" r="3"/>
+          <circle cx="300" cy="200" r="4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+
+      <a class="brand" href="index.html" aria-label="AstroTech 2027 – Back to home">
+        <!-- Decorative logo: the brand name is already provided as text next to it -->
+        <img class="brand__logo" src="./Gemini_Generated_Image_9pktsh9pktsh9pkt.jpg" alt="" width="40" height="40">
+        <span class="brand__text">
+          <span class="brand__name">AstroTech</span>
+          <span class="brand__edition">Conference 2027</span>
+        </span>
+      </a>
+
+      <!-- main.js toggles aria-expanded on this button and the "is-open" class on #main-nav -->
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-nav-state="closed">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="topics.html" aria-current="page">Topics</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="speakers.html">Speakers</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="program.html">Program</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="venue.html">Venue</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Gallery</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="faq.html">FAQ</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact</a></li>
+          <li class="main-nav__item main-nav__item--cta">
+            <a class="btn btn--primary btn--small" href="registration.html">Registration</a>
+          </li>
+          <li class="main-nav__item main-nav__item--organizer">
+            <a class="btn btn--outline btn--small" href="login.html">Organizer Space</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ============================== PAGE INTRO ============================== -->
+    <section class="page-hero" id="overview" aria-labelledby="page-title">
+      <div class="container">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb__item" aria-current="page">Topics</li>
+          </ol>
+        </nav>
+
+        <p class="page-hero__theme">International Conference on Space Systems and Experimental Astrophysics</p>
+
+        <h1 class="page-hero__title" id="page-title">Topics and tracks</h1>
+
+        <p class="page-hero__lead">
+          AstroTech 2027 is organized into four tracks. Together they follow a space mission from
+          the spacecraft and its launcher, to the instruments on board, to the laboratories that
+          prepare and interpret the measurements.
+        </p>
+
+        <!-- PHP: values can come from the `conference` table (start_date, end_date, venue) -->
+        <ul class="page-hero__facts" aria-label="Key conference information">
+          <li class="page-hero__fact">
+            <span class="page-hero__fact-label">Dates</span>
+            <time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time>
+          </li>
+          <li class="page-hero__fact">
+            <span class="page-hero__fact-label">Venue</span>
+            University Conference Center, Constantine, Algeria
+          </li>
+        </ul>
+
+        <!-- Track overview: in-page links, smooth scrolling is handled by main.js -->
+        <nav class="track-nav" aria-labelledby="track-nav-title">
+          <h2 class="visually-hidden" id="track-nav-title">Jump to a track</h2>
+          <ol class="track-nav__list">
+            <li><a class="track-nav__link" href="#track-satellites"><span class="track-nav__number">Track 1</span> Small satellites and orbital systems</a></li>
+            <li><a class="track-nav__link" href="#track-launchers"><span class="track-nav__number">Track 2</span> Launch vehicles and propulsion</a></li>
+            <li><a class="track-nav__link" href="#track-instrumentation"><span class="track-nav__number">Track 3</span> Space instrumentation and payloads</a></li>
+            <li><a class="track-nav__link" href="#track-physics"><span class="track-nav__number">Track 4</span> Astrophysics and experimental physics laboratories</a></li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!--
+      PHP: each track block below can be generated from a `topic` table
+      (id, track_number, title, summary, scope, contributions) and a `subtopic` table (topic_id, title, description).
+    -->
+
+    <!-- ============================== TRACK 1 ============================== -->
+    <section class="content-section track" id="track-satellites" aria-labelledby="track-satellites-title" data-track-id="1">
+      <div class="container">
+        <header class="section-header">
+          <p class="track__badge">Track 1</p>
+          <h2 class="section-title" id="track-satellites-title">Small satellites and orbital systems</h2>
+          <p class="section-intro">
+            Design, launch, and operation of small spacecraft, from a single CubeSat to
+            constellations that work together in orbit.
+          </p>
+        </header>
+
+        <h3 class="subsection-title" id="track-satellites-subtopics">Sub-topics</h3>
+        <ul class="info-grid info-grid--wide" aria-labelledby="track-satellites-subtopics">
+          <li class="info-card">
+            <h4 class="info-card__title">Nanosatellites and CubeSats</h4>
+            <p class="info-card__text">Platform architecture, standard form factors, commercial components, integration, and testing of small satellites.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Constellations</h4>
+            <p class="info-card__text">Coordinated fleets, formation flying, inter-satellite links, and the operation of many spacecraft at once.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Orbital dynamics</h4>
+            <p class="info-card__text">Orbit selection and prediction, perturbations, maneuver planning, collision avoidance, and end-of-life disposal.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Attitude determination and control</h4>
+            <p class="info-card__text">Star trackers, sun sensors, magnetorquers, reaction wheels, and pointing algorithms for small platforms.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Power systems</h4>
+            <p class="info-card__text">Solar arrays, batteries, power budgets, thermal control, and energy management over the mission life.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Communications</h4>
+            <p class="info-card__text">Radio links, antennas, link budgets, ground stations, data handling, and protocols for downlink and uplink.</p>
+          </li>
+        </ul>
+
+        <div class="track__details">
+          <div class="track__panel">
+            <h3 class="track__panel-title">Technical scope</h3>
+            <ul class="scope-list">
+              <li>Mission design from concept to operations</li>
+              <li>Platforms from 1U CubeSats to microsatellites of about 100&nbsp;kg</li>
+              <li>Ground segment, tracking, and data processing</li>
+              <li>Debris mitigation and responsible end-of-life planning</li>
+            </ul>
+          </div>
+          <div class="track__panel">
+            <h3 class="track__panel-title">Typical contributions</h3>
+            <ul class="tag-list">
+              <li class="tag">Flight results</li>
+              <li class="tag">Mission reports</li>
+              <li class="tag">Subsystem design</li>
+              <li class="tag">Simulation studies</li>
+              <li class="tag">Student missions</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="track__actions">
+          <a class="btn btn--primary btn--small" href="registration.html">Register for this track</a>
+          <a class="btn btn--secondary btn--small" href="program.html#track-satellites">See Track 1 sessions</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================== TRACK 2 ============================== -->
+    <section class="content-section content-section--alt track" id="track-launchers" aria-labelledby="track-launchers-title" data-track-id="2">
+      <div class="container">
+        <header class="section-header">
+          <p class="track__badge">Track 2</p>
+          <h2 class="section-title" id="track-launchers-title">Launch vehicles and propulsion</h2>
+          <p class="section-intro">
+            The engines, rockets, and test campaigns that get payloads to orbit, with a focus on
+            lower cost, higher launch frequency, and reuse.
+          </p>
+        </header>
+
+        <h3 class="subsection-title" id="track-launchers-subtopics">Sub-topics</h3>
+        <ul class="info-grid info-grid--wide" aria-labelledby="track-launchers-subtopics">
+          <li class="info-card">
+            <h4 class="info-card__title">Rocket engines</h4>
+            <p class="info-card__text">Liquid, solid, and hybrid engines: combustion, injectors, nozzles, cooling, and turbomachinery.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Light launchers</h4>
+            <p class="info-card__text">Small and medium launch vehicles, staging, trajectories, and payload integration for rideshare and dedicated flights.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Reusability</h4>
+            <p class="info-card__text">Stage recovery, landing guidance, refurbishment, and the structural and thermal effects of repeated flights.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Propellants</h4>
+            <p class="info-card__text">Cryogenic, storable, and green propellants, their handling, performance, safety, and environmental impact.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Test-bench campaigns</h4>
+            <p class="info-card__text">Static fire tests, instrumentation, data acquisition, and lessons learned from ground test programs.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Structures and flight safety</h4>
+            <p class="info-card__text">Lightweight structures, flight dynamics, range safety, and qualification of launch hardware.</p>
+          </li>
+        </ul>
+
+        <div class="track__details">
+          <div class="track__panel">
+            <h3 class="track__panel-title">Technical scope</h3>
+            <ul class="scope-list">
+              <li>Engine and vehicle design, from sounding rockets to orbital launchers</li>
+              <li>Modeling of combustion, flow, and flight performance</li>
+              <li>Ground testing, instrumentation, and safety procedures</li>
+              <li>Economics and operations of frequent and reusable launch</li>
+            </ul>
+          </div>
+          <div class="track__panel">
+            <h3 class="track__panel-title">Typical contributions</h3>
+            <ul class="tag-list">
+              <li class="tag">Test results</li>
+              <li class="tag">Design studies</li>
+              <li class="tag">Numerical models</li>
+              <li class="tag">Flight campaigns</li>
+              <li class="tag">Student rockets</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="track__actions">
+          <a class="btn btn--primary btn--small" href="registration.html">Register for this track</a>
+          <a class="btn btn--secondary btn--small" href="program.html#track-launchers">See Track 2 sessions</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================== TRACK 3 ============================== -->
+    <section class="content-section track" id="track-instrumentation" aria-labelledby="track-instrumentation-title" data-track-id="3">
+      <div class="container">
+        <header class="section-header">
+          <p class="track__badge">Track 3</p>
+          <h2 class="section-title" id="track-instrumentation-title">Space instrumentation and payloads</h2>
+          <p class="section-intro">
+            The instruments that make measurements in space, and the methods used to make sure
+            they survive launch and operate reliably in orbit.
+          </p>
+        </header>
+
+        <h3 class="subsection-title" id="track-instrumentation-subtopics">Sub-topics</h3>
+        <ul class="info-grid info-grid--wide" aria-labelledby="track-instrumentation-subtopics">
+          <li class="info-card">
+            <h4 class="info-card__title">Sensors</h4>
+            <p class="info-card__text">Magnetometers, inertial sensors, thermal sensors, and environmental monitors for small platforms.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Detectors</h4>
+            <p class="info-card__text">Photon, particle, and X-ray detectors, readout electronics, noise, and in-orbit calibration.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Onboard optics</h4>
+            <p class="info-card__text">Compact telescopes, cameras, spectrometers, thermal stability, and alignment under vibration.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Radiation-hardened electronics</h4>
+            <p class="info-card__text">Radiation effects, hardening techniques, use of commercial parts in orbit, and fault tolerance.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Space environment qualification</h4>
+            <p class="info-card__text">Thermal-vacuum, vibration, shock, and radiation testing, plus test standards and documentation.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Onboard data processing</h4>
+            <p class="info-card__text">Embedded computing, compression, autonomous data selection, and software reliability.</p>
+          </li>
+        </ul>
+
+        <div class="track__details">
+          <div class="track__panel">
+            <h3 class="track__panel-title">Technical scope</h3>
+            <ul class="scope-list">
+              <li>Instrument design under strict mass, volume, and power limits</li>
+              <li>Calibration on the ground and in orbit</li>
+              <li>Electronics reliability in space radiation conditions</li>
+              <li>Qualification plans from component to full payload</li>
+            </ul>
+          </div>
+          <div class="track__panel">
+            <h3 class="track__panel-title">Typical contributions</h3>
+            <ul class="tag-list">
+              <li class="tag">Instrument designs</li>
+              <li class="tag">Calibration methods</li>
+              <li class="tag">Radiation test data</li>
+              <li class="tag">Hardware demos</li>
+              <li class="tag">Flight heritage</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="track__actions">
+          <a class="btn btn--primary btn--small" href="registration.html">Register for this track</a>
+          <a class="btn btn--secondary btn--small" href="program.html#track-instrumentation">See Track 3 sessions</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================== TRACK 4 ============================== -->
+    <section class="content-section content-section--alt track" id="track-physics" aria-labelledby="track-physics-title" data-track-id="4">
+      <div class="container">
+        <header class="section-header">
+          <p class="track__badge">Track 4</p>
+          <h2 class="section-title" id="track-physics-title">Astrophysics and experimental physics laboratories</h2>
+          <p class="section-intro">
+            The science that motivates space missions, and the laboratories that develop methods
+            and reproduce space conditions on the ground.
+          </p>
+        </header>
+
+        <h3 class="subsection-title" id="track-physics-subtopics">Sub-topics</h3>
+        <ul class="info-grid info-grid--wide" aria-labelledby="track-physics-subtopics">
+          <li class="info-card">
+            <h4 class="info-card__title">Observational cosmology</h4>
+            <p class="info-card__text">Surveys, background radiation, large-scale structure, and the instruments and analysis they require.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Astroparticle physics</h4>
+            <p class="info-card__text">Cosmic rays, gamma rays, neutrinos, and the detectors used to study them from ground and space.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Plasmas</h4>
+            <p class="info-card__text">Space and laboratory plasmas, solar wind interaction, and electric propulsion physics.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Cryogenics</h4>
+            <p class="info-card__text">Cooling of detectors and optics, cryostats, and low-temperature measurement techniques.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Laboratory simulation</h4>
+            <p class="info-card__text">Reproducing vacuum, radiation, microgravity, and plasma conditions to test materials and instruments.</p>
+          </li>
+          <li class="info-card">
+            <h4 class="info-card__title">Data analysis and modeling</h4>
+            <p class="info-card__text">Statistical methods, numerical simulation, and comparison of laboratory results with space observations.</p>
+          </li>
+        </ul>
+
+        <div class="track__details">
+          <div class="track__panel">
+            <h3 class="track__panel-title">Technical scope</h3>
+            <ul class="scope-list">
+              <li>Experimental setups and detector development in laboratories</li>
+              <li>Linking laboratory results to the conditions of real missions</li>
+              <li>Low-temperature, vacuum, and radiation facilities</li>
+              <li>Analysis of astrophysical data and of calibration measurements</li>
+            </ul>
+          </div>
+          <div class="track__panel">
+            <h3 class="track__panel-title">Typical contributions</h3>
+            <ul class="tag-list">
+              <li class="tag">Experimental results</li>
+              <li class="tag">Facility descriptions</li>
+              <li class="tag">Observation analyses</li>
+              <li class="tag">Simulation work</li>
+              <li class="tag">Lab collaborations</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="track__actions">
+          <a class="btn btn--primary btn--small" href="registration.html">Register for this track</a>
+          <a class="btn btn--secondary btn--small" href="program.html#track-physics">See Track 4 sessions</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================== CALL TO ACTION ============================== -->
+    <section class="cta-banner" id="join" aria-labelledby="join-title">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__content">
+          <h2 class="cta-banner__title" id="join-title">Find your track at AstroTech 2027</h2>
+          <p class="cta-banner__text">
+            Read the full program to plan your four days, or register now to take part
+            in talks, workshops, and hardware demonstrations.
+          </p>
+        </div>
+        <div class="cta-banner__actions">
+          <a class="btn btn--primary btn--large" href="registration.html">Register for the conference</a>
+          <a class="btn btn--secondary btn--large" href="program.html">View the program</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container site-footer__grid">
+
+      <section class="site-footer__about" aria-labelledby="footer-about-title">
+        <h2 class="site-footer__title" id="footer-about-title">AstroTech 2027</h2>
+        <p>A conference on satellites, launch vehicles, space instrumentation, and experimental astrophysics.</p>
+      </section>
+
+      <nav class="site-footer__nav" aria-labelledby="footer-nav-title">
+        <h2 class="site-footer__title" id="footer-nav-title">Quick links</h2>
+        <ul class="site-footer__list">
+          <li><a href="context-objectives.html">Context &amp; Objectives</a></li>
+          <li><a href="topics.html">Topics</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="site-footer__venue" aria-labelledby="footer-venue-title">
+        <h2 class="site-footer__title" id="footer-venue-title">Venue</h2>
+        <!-- PHP: address from the `conference` table -->
+        <address class="site-footer__address">
+          University Conference Center<br>
+          Constantine, Algeria<br>
+          <a href="venue.html">Directions and accommodation</a>
+        </address>
+        <p><time datetime="2027-07-20">July 20</time> to <time datetime="2027-07-23">July 23, 2027</time></p>
+      </section>
+
+      <nav class="site-footer__social" aria-labelledby="footer-social-title">
+        <h2 class="site-footer__title" id="footer-social-title">Follow us</h2>
+        <!-- Replace the hrefs with the conference's official accounts -->
+        <ul class="social-list">
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__legal container">
+      <p>&copy; <span id="footer-year">2027</span> AstroTech – University project. All rights reserved.</p>
+      <ul class="site-footer__legal-links">
+        <li><a href="legal-notice.html">Legal notice</a></li>
+        <li><a href="terms-of-use.html">Terms of use</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+      </ul>
+      <a class="site-footer__back-to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

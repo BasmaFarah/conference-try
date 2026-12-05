@@ -1,0 +1,409 @@
+/* ==========================================================================
+   AstroTech – additions for venue, gallery, faq and contact pages
+   Append to style.css. Requires the earlier blocks: tokens (:root), .page-hero,
+   .content-section, .info-card, .cta-banner, .speaker-filters, .filter-bar,
+   .chip, .field__control and .speakers__empty.
+   ========================================================================== */
+
+/* ---------- Shared helpers (venue, contact) ---------- */
+.split {
+    display: grid;
+    gap: 2rem;
+}
+
+.detail-card {
+    padding: 1.25rem 1.5rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-style: normal;
+    line-height: 1.7;
+}
+
+.map-placeholder {
+    display: grid;
+    place-items: center;
+    min-height: 220px;
+    margin-top: 1rem;
+    background: rgba(8, 8, 23, .6);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius);
+    color: var(--text-soft);
+}
+
+.note {
+    margin: 1.5rem 0 0;
+    padding: 1rem 1.25rem;
+    background: rgba(103, 213, 255, .08);
+    border-left: 3px solid var(--accent);
+    border-radius: var(--radius-sm);
+}
+
+.note strong {
+    color: var(--text);
+}
+
+.detail-list {
+    display: grid;
+    gap: .75rem;
+    margin: 0;
+}
+
+.detail-list__row {
+    display: grid;
+    gap: .35rem;
+    padding: 1.1rem 1.25rem;
+    background: rgba(27, 22, 64, .85);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+}
+
+.detail-list dt {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.detail-list dd {
+    margin: 0;
+    color: var(--text-soft);
+}
+
+@media (min-width: 900px) {
+    .split {
+        grid-template-columns: 1.5fr 1fr;
+        align-items: start;
+    }
+
+    .detail-list__row {
+        grid-template-columns: 14rem 1fr;
+        gap: 1.5rem;
+    }
+}
+
+/* ---------- Gallery ---------- */
+.gallery-grid {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.gallery-item[hidden] {
+    display: none;
+}
+
+.gallery-item__figure {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.gallery-item__figure:hover,
+.gallery-item__figure:focus-within {
+    border-color: var(--hover);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+
+.gallery-item__link {
+    display: block;
+    overflow: hidden;
+}
+
+.gallery-item__image {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    background: var(--bg-navbar);
+    transition: transform .3s ease;
+}
+
+.gallery-item__link:hover .gallery-item__image {
+    transform: scale(1.04);
+}
+
+.gallery-item__caption {
+    display: grid;
+    gap: .2rem;
+    padding: 1rem 1.25rem;
+}
+
+.gallery-item__title {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.gallery-item__meta {
+    color: var(--accent);
+    font-size: .85rem;
+}
+
+/* Lightbox (native dialog) */
+.lightbox {
+    width: min(94vw, 960px);
+    max-height: 94vh;
+    padding: 0;
+    background: var(--bg-navbar);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--text);
+}
+
+.lightbox::backdrop {
+    background: rgba(5, 11, 29, .88);
+}
+
+.lightbox__inner {
+    position: relative;
+    display: grid;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.lightbox__close {
+    justify-self: end;
+    padding: .5rem 1rem;
+    background: var(--btn);
+    border: 0;
+    border-radius: 999px;
+    color: var(--text);
+    font: 700 .9rem/1 var(--font-body);
+    cursor: pointer;
+}
+
+.lightbox__close:hover,
+.lightbox__close:focus-visible {
+    background: var(--hover);
+    color: var(--bg-main);
+}
+
+.lightbox__figure {
+    margin: 0;
+}
+
+.lightbox__image {
+    width: 100%;
+    max-height: 68vh;
+    object-fit: contain;
+    background: var(--bg-main);
+    border-radius: var(--radius-sm);
+}
+
+.lightbox__caption {
+    margin-top: .75rem;
+    color: var(--text-soft);
+}
+
+.lightbox__nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .75rem;
+}
+
+/* ---------- FAQ accordion ---------- */
+.faq-group {
+    display: grid;
+    gap: .75rem;
+    max-width: 52rem;
+}
+
+.faq-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    transition: border-color .2s ease;
+}
+
+.faq-item:hover,
+.faq-item[open] {
+    border-color: var(--hover);
+}
+
+.faq-item__question {
+    position: relative;
+    display: block;
+    padding: 1rem 3rem 1rem 1.25rem;
+    color: var(--text);
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item__question::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item__question::after {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    right: 1.25rem;
+    transform: translateY(-50%);
+    color: var(--accent);
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+.faq-item[open] > .faq-item__question::after {
+    content: "\2212";
+}
+
+.faq-item__answer {
+    padding: 0 1.25rem 1.1rem;
+}
+
+.faq-item__answer p:last-child {
+    margin-bottom: 0;
+}
+
+/* ---------- Contact ---------- */
+.contact-layout {
+    display: grid;
+    gap: 2.5rem;
+}
+
+.contact-list {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.contact-card {
+    padding: 1.1rem 1.25rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+}
+
+.contact-card__title {
+    margin-bottom: .35rem;
+    color: var(--accent);
+    font-size: 1rem;
+}
+
+.contact-card__line {
+    margin: 0 0 .25rem;
+    font-size: .95rem;
+    overflow-wrap: anywhere;
+}
+
+.contact-form {
+    display: grid;
+    gap: 1.25rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: rgba(27, 22, 64, .85);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.form-row {
+    display: grid;
+    gap: 1.25rem;
+}
+
+textarea.field__control {
+    min-height: 9rem;
+    resize: vertical;
+}
+
+select.field__control {
+    appearance: auto;
+}
+
+.field__hint {
+    margin: .35rem 0 0;
+    font-size: .85rem;
+}
+
+.field__error {
+    margin: .35rem 0 0;
+    color: #FFB4B4;
+    font-size: .88rem;
+    font-weight: 600;
+}
+
+.field__error[hidden] {
+    display: none;
+}
+
+.field__control[aria-invalid="true"] {
+    border-color: #FF8A8A;
+}
+
+.field--check {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: .25rem .75rem;
+    align-items: start;
+}
+
+.field--check input {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: .2rem;
+    accent-color: var(--btn);
+}
+
+.field--check label {
+    color: var(--text-soft);
+    font-size: .95rem;
+}
+
+.field--check .field__error {
+    grid-column: 2;
+}
+
+/* Spam trap: kept off-screen instead of display:none so simple bots still fill it in */
+.form-trap {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.form-status {
+    margin: 0;
+    font-weight: 600;
+}
+
+.form-status:empty {
+    display: none;
+}
+
+.form-status.is-success {
+    color: var(--accent);
+}
+
+.form-status.is-error {
+    color: #FFB4B4;
+}
+
+@media (min-width: 700px) {
+    .form-row {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1000px) {
+    .contact-layout {
+        grid-template-columns: 1fr 1.4fr;
+        align-items: start;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-actions .btn {
+        width: 100%;
+    }
+}
